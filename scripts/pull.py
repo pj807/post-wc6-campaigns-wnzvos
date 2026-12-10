@@ -230,15 +230,19 @@ def main():
             by_day[d] = by_day.get(d, 0) + 1
         tag = next(c["campaign_tag"] for c in CFG["campaigns"] if c.get("campaign_tag"))
         uniq = {cid for _, cid in subs if cid}
-        tagged, unknown = 0, 0
+        tagged_ids, unknown = set(), 0
         for cid in uniq:
             tags = api.contact_tags(cid)
             if tags is None:
                 unknown += 1
             elif tag in tags:
-                tagged += 1
+                tagged_ids.add(cid)
+        tagged = len(tagged_ids)
+        # Garrett's report counts through the end of yesterday (Pacific), like its email "To date" lines; the page stays live.
+        upto = [cid for t, cid in subs if ts(t).astimezone(TZ).date().isoformat() <= yday]
         apps.update(status="ok", to_date=len(subs), yesterday=by_day.get(yday, 0), today=by_day.get(today.isoformat(), 0),
-                    people=len(uniq), from_campaign=tagged, by_day=dict(sorted(by_day.items())))
+                    people=len(uniq), from_campaign=tagged, by_day=dict(sorted(by_day.items())),
+                    to_yday=len(upto), from_campaign_yday=len({c for c in upto if c in tagged_ids}))
         if unknown:
             FLAGS.append(f"{unknown} applicant contact(s) couldn't be read for the campaign tag.")
         log(f"Applications: {len(subs)} since {A['since']} · {apps['yesterday']} yesterday · {tagged} from campaign contacts")
@@ -270,11 +274,11 @@ def main():
             log(f"Report format changed (v{frozen.get('format', 1)} -> v{REPORT_FORMAT}): rebuilding today's report with current numbers.")
         frozen = {"format": REPORT_FORMAT, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "as_of": et_stamp(now), "yesterday": yday, "report": report,
                   "camps": {k: {"yesterday": c["yesterday"], "to_date": c["to_yday"], "left": c["left"], "next": c["next"]} for k, c in camps.items()},
-                  "applications": {k: apps.get(k) for k in ("status", "to_date", "yesterday", "from_campaign")}}
+                  "applications": {k: apps.get(k) for k in ("status", "to_date", "yesterday", "from_campaign", "to_yday", "from_campaign_yday")}}
         log("Morning snapshot set: today's report is fixed until tomorrow's 7am run.")
     elif (frozen.get("applications") or {}).get("status") == "pending" and apps.get("status") == "ok":
         frozen["report"] = build_report_from_frozen(frozen, apps, now)   # applications arrived later in the day: fill them in
-        frozen["applications"] = {k: apps.get(k) for k in ("status", "to_date", "yesterday", "from_campaign")}
+        frozen["applications"] = {k: apps.get(k) for k in ("status", "to_date", "yesterday", "from_campaign", "to_yday", "from_campaign_yday")}
 
     start = Date.fromisoformat(CFG["campaign_start"])
     day_n = min(7, max(0, (today_et - start).days + 1))
@@ -326,7 +330,8 @@ def render_report(yday, stamp, C, apps):
     t1, t2 = op["to_date"], sv["to_date"]
     d = Date.fromisoformat(yday)
     if apps.get("status") == "ok":
-        aline = f"Applications: {apps['yesterday']} yesterday · {apps['to_date']} to date ({apps['from_campaign']} from campaign contacts)"
+        aline = (f"Applications: {apps['yesterday']} yesterday · {apps.get('to_yday', apps['to_date'])} to date "
+                 f"({apps.get('from_campaign_yday', apps['from_campaign'])} from campaign contacts)")
     else:
         aline = "Applications: pending (survey access being added)"
     em = lambda n: f"{n} email" + ("" if n == 1 else "s")
