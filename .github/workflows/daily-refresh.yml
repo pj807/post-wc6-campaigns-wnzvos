@@ -1,0 +1,54 @@
+# Refreshes the dashboard numbers every 6 hours (data ready by 7am, 1pm, 7pm and 1am ET), and on demand ("Run workflow" on the Actions tab).
+# Same schedule as the WC6 dashboard. GitHub schedules use UTC; December is EST (UTC-5). Each run starts 45 minutes early
+# because GitHub often starts scheduled runs late.
+# After the Dec 14 7am ET report (covering Dec 13), disable this: gh workflow disable "Daily refresh" -R <this repo>
+name: Daily refresh
+
+on:
+  schedule:
+    - cron: "15 11 * * *"   # 6:15am ET -> data by 7am ET (8pm Manila). Main run: sets Garrett's report for the day
+    - cron: "15 17 * * *"   # 12:15pm ET -> data by 1pm
+    - cron: "15 23 * * *"   # 6:15pm ET -> data by 7pm
+    - cron: "15 5 * * *"    # 12:15am ET -> data by 1am (still the previous day in Pacific time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Read-only GHL key, stored as the repo secret GHL_TOKEN. Never printed.
+      # If the pull stops (GHL error, short data, sends went down), wait 3 minutes and try once more.
+      - name: Pull fresh numbers from GHL
+        env:
+          GHL_TOKEN: ${{ secrets.GHL_TOKEN }}
+        run: python3 -I scripts/pull.py || { echo "First try stopped; trying again in 3 minutes."; sleep 180; python3 -I scripts/pull.py; }
+
+      # If anything private slipped in, the run stops here and nothing is published.
+      - name: Privacy scan
+        run: python3 -I scripts/privacy_scan.py index.html data.json summary.json report.txt config.json changelog.json
+
+      # Only the three data files change. If any step above failed, this never runs, so the last good data stays live.
+      - name: Publish
+        run: |
+          git config user.name "post-wc6-refresh-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json summary.json report.txt
+          git diff --cached --quiet && { echo "No changes."; exit 0; }
+          python3 -I scripts/privacy_scan.py
+          git commit -q -m "Daily numbers $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull -q --rebase -X theirs
+          git push

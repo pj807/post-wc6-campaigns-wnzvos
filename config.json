@@ -1,0 +1,67 @@
+{
+  "_note": "Post-WC6 campaigns dashboard settings. Totals only. Emails are matched by workflow step ID, never by subject (One Pivot Dec 7 and Dec 8 share a subject).",
+  "location_id": "BDeGaczWUBVqlvyWoI7l",
+  "timezone": "America/Los_Angeles",
+  "display_timezone": "America/New_York",
+  "campaign_start": "2026-12-07",
+  "campaign_end": "2026-12-13",
+  "send_time_et": "06:00",
+  "update_times_et": ["01:00", "07:00", "13:00", "19:00"],
+  "thresholds": {"_how": "A number turns red when it goes past these (percent). Unsub = of delivered, bounce = of sent.", "email_unsub_pct": 0.5, "email_bounce_pct": 2},
+  "sent_min": 10,
+  "safety": {"_how": "Stop (publish nothing) if an email's sends drop by more than this vs the last good run.", "sent_drop_ok_count": 5, "sent_drop_ok_pct": 0.5},
+  "campaigns": [
+    {
+      "key": "op",
+      "name": "WC6 + One Pivot",
+      "short": "One Pivot",
+      "audience": "graduates with the app",
+      "color": "red",
+      "workflow_id": "07410e29-9a88-4c0d-850b-108468241b2f",
+      "workflow_name": "1.0 - One Pivot Daily Emails (Dec 7-13)",
+      "enrolled": 315,
+      "_enrolled": "Live workflow list Dec 10, 2026 (total = active = 315). No trigger, so it only changes if someone is added by hand.",
+      "no_links": true,
+      "baseline": {"version": 4, "updated_at": "2026-12-08T15:02:07.819Z"},
+      "steps": [
+        {"id": "50ce5fc7-8837-467b-add7-7ed13ee12b9a", "date": "2026-12-07", "name": "Email - Dec 7 One Pivot", "subject": "The event is over. The game has begun.", "on_enroll": true},
+        {"id": "1c9ea08a-eb99-4167-916e-c96be9753437", "date": "2026-12-08", "name": "Email - Dec 8 One Pivot", "subject": "The event is over. The game has begun."},
+        {"id": "f6412508-5055-4f54-8f09-8e40cf25e68f", "date": "2026-12-09", "name": "Email - Dec 9 One Pivot", "subject": "What if you're the problem?"},
+        {"id": "21d6bfca-b782-465f-a46c-5935a661525b", "date": "2026-12-10", "name": "Email - Dec 10 One Pivot", "subject": "What if there was another story?"},
+        {"id": "93493f48-20bf-40b4-b3e3-8158890667d4", "date": "2026-12-11", "name": "Email - Dec 11 One Pivot", "subject": "Nothing changes until you make a move."},
+        {"id": "ecfcfd60-29ea-44db-98ed-ee9424cebf13", "date": "2026-12-12", "name": "Email - Dec 12 One Pivot", "subject": "Stack for POWER. Attack for PRODUCTION."},
+        {"id": "4788db21-9d35-4033-82e0-c26390fec40f", "date": "2026-12-13", "name": "Email - Dec 13 One Pivot", "subject": "Your next Weekly War begins today."}
+      ]
+    },
+    {
+      "key": "sv",
+      "name": "Savage Syndicate",
+      "short": "Savage",
+      "audience": "men",
+      "color": "gold",
+      "workflow_id": "4479aa10-ea6d-4b3a-a10f-efc3036fa832",
+      "workflow_name": "2.0 - Savage Syndicate Emails (Dec 7-13)",
+      "enrolled": 23944,
+      "_enrolled": "Live workflow list Dec 10, 2026 (total = active = 23,944). The Dec 7 3 PM ET figure of 3,009 was taken mid-enrollment.",
+      "no_links": false,
+      "link": "savagemodernman.com/vid1",
+      "campaign_tag": "savage-dec-2027-emails",
+      "baseline": {"version": 4, "updated_at": "2026-12-08T15:02:10.210Z"},
+      "steps": [
+        {"id": "56b49fc2-8bdc-4340-be34-a31bcc27f044", "date": "2026-12-07", "name": "Email - Dec 7 Savage", "subject": "45 men have made their decision.", "on_enroll": true},
+        {"id": "595bb159-fed5-4a22-bfb0-3cd1807ab644", "date": "2026-12-08", "name": "Email - Dec 8 Savage", "subject": "Who has access to your mind?"},
+        {"id": "45eb8395-8224-4bfb-b4ac-85f04c7530ed", "date": "2026-12-09", "name": "Email - Dec 9 Savage", "subject": "The higher you climb, the fewer men understand."},
+        {"id": "cfcb6add-3711-445a-a9d0-ac9fba470c52", "date": "2026-12-10", "name": "Email - Dec 10 Savage", "subject": "One conversation can change everything."},
+        {"id": "1f8e1cb8-01fe-4dbf-9d7d-a9bd03610084", "date": "2026-12-11", "name": "Email - Dec 11 Savage", "subject": "We are not getting together to talk about winning."},
+        {"id": "d9470a7b-c22d-4a94-9531-5e1c2cbc7a09", "date": "2026-12-12", "name": "Email - Dec 12 Savage", "subject": "You've proven you can build. Now what?"},
+        {"id": "882a1a05-947b-4bde-b25b-d58d3c7a1bf0", "date": "2026-12-13", "name": "Email - Dec 13 Savage", "subject": "Who will you stand beside in 2027?"}
+      ]
+    }
+  ],
+  "applications": {
+    "_how": "Savage Syndicate 2027 applications = submissions of this GHL survey (PJ confirmed Dec 10). Linked from savagemodernman.com/vid1-4 > 'The 50' (/v4-972459) > Begin Application. Counted from Dec 7 (Pacific day). 'From campaign contacts' = the contact has the Savage campaign tag. Totals only.",
+    "survey_id": "mmrbW0No77S1T9uw9qNq",
+    "survey_name": "Savage Application",
+    "since": "2026-12-07"
+  }
+}

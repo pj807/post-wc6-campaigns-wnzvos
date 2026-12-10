@@ -1,0 +1,404 @@
+{
+ "generated_at": "2026-12-10T14:37:42Z",
+ "as_of": "Dec 10, 9:37am ET",
+ "today": "2026-12-10",
+ "yesterday": "2026-12-09",
+ "day": 4,
+ "days": 7,
+ "campaign_start": "2026-12-07",
+ "campaign_end": "2026-12-13",
+ "update_times_et": [
+  "01:00",
+  "07:00",
+  "13:00",
+  "19:00"
+ ],
+ "thresholds": {
+  "_how": "A number turns red when it goes past these (percent). Unsub = of delivered, bounce = of sent.",
+  "email_unsub_pct": 0.5,
+  "email_bounce_pct": 2
+ },
+ "campaigns": {
+  "op": {
+   "key": "op",
+   "name": "WC6 + One Pivot",
+   "short": "One Pivot",
+   "audience": "graduates with the app",
+   "color": "red",
+   "enrolled": 315,
+   "no_links": true,
+   "link": null,
+   "workflow_status": "published",
+   "planned": 7,
+   "sent": 4,
+   "left": 3,
+   "last": "2026-12-13",
+   "next": {
+    "date": "2026-12-11",
+    "subject": "Nothing changes until you make a move.",
+    "label": "Fri Dec 11, 6:00 AM ET"
+   },
+   "to_date": {
+    "sent": 1168,
+    "delivered": 1165,
+    "opened": 514,
+    "clicked": 0,
+    "unsub": 1,
+    "bounced": 3,
+    "complaints": 0,
+    "emails": 4
+   },
+   "yesterday": {
+    "sent": 294,
+    "delivered": 294,
+    "opened": 138,
+    "clicked": 0,
+    "unsub": 1,
+    "bounced": 0,
+    "complaints": 0,
+    "emails": 1,
+    "subject": "What if you're the problem?",
+    "date": "2026-12-09"
+   }
+  },
+  "sv": {
+   "key": "sv",
+   "name": "Savage Syndicate",
+   "short": "Savage",
+   "audience": "men",
+   "color": "gold",
+   "enrolled": 23944,
+   "no_links": false,
+   "link": "savagemodernman.com/vid1",
+   "workflow_status": "published",
+   "planned": 7,
+   "sent": 4,
+   "left": 3,
+   "last": "2026-12-13",
+   "next": {
+    "date": "2026-12-11",
+    "subject": "We are not getting together to talk about winning.",
+    "label": "Fri Dec 11, 6:00 AM ET"
+   },
+   "to_date": {
+    "sent": 88923,
+    "delivered": 88213,
+    "opened": 22580,
+    "clicked": 338,
+    "unsub": 76,
+    "bounced": 650,
+    "complaints": 2,
+    "emails": 4
+   },
+   "yesterday": {
+    "sent": 22235,
+    "delivered": 22072,
+    "opened": 5879,
+    "clicked": 67,
+    "unsub": 22,
+    "bounced": 160,
+    "complaints": 1,
+    "emails": 1,
+    "subject": "The higher you climb, the fewer men understand.",
+    "date": "2026-12-09"
+   }
+  }
+ },
+ "emails": [
+  {
+   "camp": "op",
+   "step_id": "50ce5fc7-8837-467b-add7-7ed13ee12b9a",
+   "date": "2026-12-07",
+   "step": "Email - Dec 7 One Pivot",
+   "subject": "The event is over. The game has begun.",
+   "status": "sent",
+   "sent": 287,
+   "delivered": 286,
+   "opened": 149,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 1,
+   "complaints": 0
+  },
+  {
+   "camp": "op",
+   "step_id": "1c9ea08a-eb99-4167-916e-c96be9753437",
+   "date": "2026-12-08",
+   "step": "Email - Dec 8 One Pivot",
+   "subject": "The event is over. The game has begun.",
+   "status": "sent",
+   "sent": 294,
+   "delivered": 293,
+   "opened": 140,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 1,
+   "complaints": 0
+  },
+  {
+   "camp": "op",
+   "step_id": "f6412508-5055-4f54-8f09-8e40cf25e68f",
+   "date": "2026-12-09",
+   "step": "Email - Dec 9 One Pivot",
+   "subject": "What if you're the problem?",
+   "status": "sent",
+   "sent": 294,
+   "delivered": 294,
+   "opened": 138,
+   "clicked": 0,
+   "unsub": 1,
+   "bounced": 0,
+   "complaints": 0
+  },
+  {
+   "camp": "op",
+   "step_id": "21d6bfca-b782-465f-a46c-5935a661525b",
+   "date": "2026-12-10",
+   "step": "Email - Dec 10 One Pivot",
+   "subject": "What if there was another story?",
+   "status": "sent",
+   "sent": 293,
+   "delivered": 292,
+   "opened": 87,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 1,
+   "complaints": 0
+  },
+  {
+   "camp": "op",
+   "step_id": "93493f48-20bf-40b4-b3e3-8158890667d4",
+   "date": "2026-12-11",
+   "step": "Email - Dec 11 One Pivot",
+   "subject": "Nothing changes until you make a move.",
+   "status": "scheduled",
+   "sent": 0,
+   "delivered": 0,
+   "opened": 0,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 0,
+   "complaints": 0
+  },
+  {
+   "camp": "op",
+   "step_id": "ecfcfd60-29ea-44db-98ed-ee9424cebf13",
+   "date": "2026-12-12",
+   "step": "Email - Dec 12 One Pivot",
+   "subject": "Stack for POWER. Attack for PRODUCTION.",
+   "status": "scheduled",
+   "sent": 0,
+   "delivered": 0,
+   "opened": 0,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 0,
+   "complaints": 0
+  },
+  {
+   "camp": "op",
+   "step_id": "4788db21-9d35-4033-82e0-c26390fec40f",
+   "date": "2026-12-13",
+   "step": "Email - Dec 13 One Pivot",
+   "subject": "Your next Weekly War begins today.",
+   "status": "scheduled",
+   "sent": 0,
+   "delivered": 0,
+   "opened": 0,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 0,
+   "complaints": 0
+  },
+  {
+   "camp": "sv",
+   "step_id": "56b49fc2-8bdc-4340-be34-a31bcc27f044",
+   "date": "2026-12-07",
+   "step": "Email - Dec 7 Savage",
+   "subject": "45 men have made their decision.",
+   "status": "sent",
+   "sent": 22228,
+   "delivered": 22030,
+   "opened": 6017,
+   "clicked": 149,
+   "unsub": 27,
+   "bounced": 165,
+   "complaints": 1
+  },
+  {
+   "camp": "sv",
+   "step_id": "595bb159-fed5-4a22-bfb0-3cd1807ab644",
+   "date": "2026-12-08",
+   "step": "Email - Dec 8 Savage",
+   "subject": "Who has access to your mind?",
+   "status": "sent",
+   "sent": 22251,
+   "delivered": 22073,
+   "opened": 6190,
+   "clicked": 71,
+   "unsub": 22,
+   "bounced": 167,
+   "complaints": 0
+  },
+  {
+   "camp": "sv",
+   "step_id": "45eb8395-8224-4bfb-b4ac-85f04c7530ed",
+   "date": "2026-12-09",
+   "step": "Email - Dec 9 Savage",
+   "subject": "The higher you climb, the fewer men understand.",
+   "status": "sent",
+   "sent": 22235,
+   "delivered": 22072,
+   "opened": 5879,
+   "clicked": 67,
+   "unsub": 22,
+   "bounced": 160,
+   "complaints": 1
+  },
+  {
+   "camp": "sv",
+   "step_id": "cfcb6add-3711-445a-a9d0-ac9fba470c52",
+   "date": "2026-12-10",
+   "step": "Email - Dec 10 Savage",
+   "subject": "One conversation can change everything.",
+   "status": "sent",
+   "sent": 22209,
+   "delivered": 22038,
+   "opened": 4494,
+   "clicked": 51,
+   "unsub": 5,
+   "bounced": 158,
+   "complaints": 0
+  },
+  {
+   "camp": "sv",
+   "step_id": "1f8e1cb8-01fe-4dbf-9d7d-a9bd03610084",
+   "date": "2026-12-11",
+   "step": "Email - Dec 11 Savage",
+   "subject": "We are not getting together to talk about winning.",
+   "status": "scheduled",
+   "sent": 0,
+   "delivered": 0,
+   "opened": 0,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 0,
+   "complaints": 0
+  },
+  {
+   "camp": "sv",
+   "step_id": "d9470a7b-c22d-4a94-9531-5e1c2cbc7a09",
+   "date": "2026-12-12",
+   "step": "Email - Dec 12 Savage",
+   "subject": "You've proven you can build. Now what?",
+   "status": "scheduled",
+   "sent": 0,
+   "delivered": 0,
+   "opened": 0,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 0,
+   "complaints": 0
+  },
+  {
+   "camp": "sv",
+   "step_id": "882a1a05-947b-4bde-b25b-d58d3c7a1bf0",
+   "date": "2026-12-13",
+   "step": "Email - Dec 13 Savage",
+   "subject": "Who will you stand beside in 2027?",
+   "status": "scheduled",
+   "sent": 0,
+   "delivered": 0,
+   "opened": 0,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 0,
+   "complaints": 0
+  }
+ ],
+ "applications": {
+  "survey_name": "Savage Application",
+  "since": "2026-12-07",
+  "status": "pending",
+  "why": "The GHL key can't read surveys yet (HTTP 401)."
+ },
+ "plan_check": {
+  "stale": false,
+  "items": []
+ },
+ "flags": [],
+ "frozen": {
+  "at": "2026-12-10T14:37:42Z",
+  "as_of": "Dec 10, 9:37am ET",
+  "yesterday": "2026-12-09",
+  "report": "After WarriorCon 6 \u2014 campaigns report for Wed Dec 9 (updated Dec 10, 9:37am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\nSavage: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: What if you're the problem? \u2014 294 sent \u00b7 46.9% opened \u00b7 1 unsub\nTo date: 4 emails \u00b7 1,168 sent \u00b7 44.1% opened \u00b7 1 unsub \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: The higher you climb, the fewer men understand. \u2014 22,235 sent \u00b7 26.6% opened \u00b7 0.30% clicked \u00b7 22 unsubs\nTo date: 4 emails \u00b7 88,923 sent \u00b7 25.6% opened \u00b7 0.38% clicked \u00b7 76 unsubs\nApplications: pending (survey access being added)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
+  "camps": {
+   "op": {
+    "yesterday": {
+     "sent": 294,
+     "delivered": 294,
+     "opened": 138,
+     "clicked": 0,
+     "unsub": 1,
+     "bounced": 0,
+     "complaints": 0,
+     "emails": 1,
+     "subject": "What if you're the problem?",
+     "date": "2026-12-09"
+    },
+    "to_date": {
+     "sent": 1168,
+     "delivered": 1165,
+     "opened": 514,
+     "clicked": 0,
+     "unsub": 1,
+     "bounced": 3,
+     "complaints": 0,
+     "emails": 4
+    },
+    "left": 3,
+    "next": {
+     "date": "2026-12-11",
+     "subject": "Nothing changes until you make a move.",
+     "label": "Fri Dec 11, 6:00 AM ET"
+    }
+   },
+   "sv": {
+    "yesterday": {
+     "sent": 22235,
+     "delivered": 22072,
+     "opened": 5879,
+     "clicked": 67,
+     "unsub": 22,
+     "bounced": 160,
+     "complaints": 1,
+     "emails": 1,
+     "subject": "The higher you climb, the fewer men understand.",
+     "date": "2026-12-09"
+    },
+    "to_date": {
+     "sent": 88923,
+     "delivered": 88213,
+     "opened": 22580,
+     "clicked": 338,
+     "unsub": 76,
+     "bounced": 650,
+     "complaints": 2,
+     "emails": 4
+    },
+    "left": 3,
+    "next": {
+     "date": "2026-12-11",
+     "subject": "We are not getting together to talk about winning.",
+     "label": "Fri Dec 11, 6:00 AM ET"
+    }
+   }
+  },
+  "applications": {
+   "status": "pending",
+   "to_date": null,
+   "yesterday": null,
+   "from_campaign": null
+  }
+ }
+}
