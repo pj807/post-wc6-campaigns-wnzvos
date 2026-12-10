@@ -1,12 +1,12 @@
 {
- "as_of": "Dec 10, 9:37am ET",
+ "as_of": "Dec 10, 10:27am ET",
  "yesterday": "2026-12-09",
  "camps": {
   "op": {
    "yesterday": {
     "sent": 294,
     "delivered": 294,
-    "opened": 138,
+    "opened": 140,
     "clicked": 0,
     "unsub": 1,
     "bounced": 0,
@@ -16,14 +16,14 @@
     "date": "2026-12-09"
    },
    "to_date": {
-    "sent": 1168,
-    "delivered": 1165,
-    "opened": 514,
+    "sent": 875,
+    "delivered": 873,
+    "opened": 429,
     "clicked": 0,
     "unsub": 1,
-    "bounced": 3,
+    "bounced": 2,
     "complaints": 0,
-    "emails": 4
+    "emails": 3
    },
    "left": 3,
    "next": {
@@ -36,7 +36,7 @@
    "yesterday": {
     "sent": 22235,
     "delivered": 22072,
-    "opened": 5879,
+    "opened": 5892,
     "clicked": 67,
     "unsub": 22,
     "bounced": 160,
@@ -46,14 +46,14 @@
     "date": "2026-12-09"
    },
    "to_date": {
-    "sent": 88923,
-    "delivered": 88213,
-    "opened": 22580,
-    "clicked": 338,
-    "unsub": 76,
-    "bounced": 650,
+    "sent": 66714,
+    "delivered": 66175,
+    "opened": 18104,
+    "clicked": 287,
+    "unsub": 71,
+    "bounced": 492,
     "complaints": 2,
-    "emails": 4
+    "emails": 3
    },
    "left": 3,
    "next": {

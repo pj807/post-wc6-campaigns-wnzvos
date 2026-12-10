@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T14:39:03Z",
- "as_of": "Dec 10, 9:39am ET",
+ "generated_at": "2026-12-10T15:27:34Z",
+ "as_of": "Dec 10, 10:27am ET",
  "today": "2026-12-10",
  "yesterday": "2026-12-09",
  "day": 4,
@@ -41,17 +41,27 @@
    "to_date": {
     "sent": 1168,
     "delivered": 1165,
-    "opened": 514,
+    "opened": 520,
     "clicked": 0,
     "unsub": 1,
     "bounced": 3,
     "complaints": 0,
     "emails": 4
    },
+   "to_yday": {
+    "sent": 875,
+    "delivered": 873,
+    "opened": 429,
+    "clicked": 0,
+    "unsub": 1,
+    "bounced": 2,
+    "complaints": 0,
+    "emails": 3
+   },
    "yesterday": {
     "sent": 294,
     "delivered": 294,
-    "opened": 138,
+    "opened": 140,
     "clicked": 0,
     "unsub": 1,
     "bounced": 0,
@@ -83,17 +93,27 @@
    "to_date": {
     "sent": 88923,
     "delivered": 88213,
-    "opened": 22583,
-    "clicked": 338,
-    "unsub": 76,
+    "opened": 22744,
+    "clicked": 339,
+    "unsub": 79,
     "bounced": 650,
     "complaints": 2,
     "emails": 4
    },
+   "to_yday": {
+    "sent": 66714,
+    "delivered": 66175,
+    "opened": 18104,
+    "clicked": 287,
+    "unsub": 71,
+    "bounced": 492,
+    "complaints": 2,
+    "emails": 3
+   },
    "yesterday": {
     "sent": 22235,
     "delivered": 22072,
-    "opened": 5879,
+    "opened": 5892,
     "clicked": 67,
     "unsub": 22,
     "bounced": 160,
@@ -144,7 +164,7 @@
    "status": "sent",
    "sent": 294,
    "delivered": 294,
-   "opened": 138,
+   "opened": 140,
    "clicked": 0,
    "unsub": 1,
    "bounced": 0,
@@ -159,7 +179,7 @@
    "status": "sent",
    "sent": 293,
    "delivered": 292,
-   "opened": 87,
+   "opened": 91,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -219,7 +239,7 @@
    "status": "sent",
    "sent": 22228,
    "delivered": 22030,
-   "opened": 6017,
+   "opened": 6018,
    "clicked": 149,
    "unsub": 27,
    "bounced": 165,
@@ -234,7 +254,7 @@
    "status": "sent",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6190,
+   "opened": 6194,
    "clicked": 71,
    "unsub": 22,
    "bounced": 167,
@@ -249,7 +269,7 @@
    "status": "sent",
    "sent": 22235,
    "delivered": 22072,
-   "opened": 5879,
+   "opened": 5892,
    "clicked": 67,
    "unsub": 22,
    "bounced": 160,
@@ -264,9 +284,9 @@
    "status": "sent",
    "sent": 22209,
    "delivered": 22038,
-   "opened": 4497,
-   "clicked": 51,
-   "unsub": 5,
+   "opened": 4640,
+   "clicked": 52,
+   "unsub": 8,
    "bounced": 158,
    "complaints": 0
   },
@@ -328,16 +348,17 @@
  },
  "flags": [],
  "frozen": {
-  "at": "2026-12-10T14:37:42Z",
-  "as_of": "Dec 10, 9:37am ET",
+  "format": 2,
+  "at": "2026-12-10T15:27:34Z",
+  "as_of": "Dec 10, 10:27am ET",
   "yesterday": "2026-12-09",
-  "report": "After WarriorCon 6 \u2014 campaigns report for Wed Dec 9 (updated Dec 10, 9:37am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\nSavage: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: What if you're the problem? \u2014 294 sent \u00b7 46.9% opened \u00b7 1 unsub\nTo date: 4 emails \u00b7 1,168 sent \u00b7 44.1% opened \u00b7 1 unsub \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: The higher you climb, the fewer men understand. \u2014 22,235 sent \u00b7 26.6% opened \u00b7 0.30% clicked \u00b7 22 unsubs\nTo date: 4 emails \u00b7 88,923 sent \u00b7 25.6% opened \u00b7 0.38% clicked \u00b7 76 unsubs\nApplications: pending (survey access being added)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
+  "report": "After WarriorCon 6 \u2014 campaigns report for Wed Dec 9 (updated Dec 10, 10:27am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\nSavage: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: What if you're the problem? \u2014 294 sent \u00b7 47.6% opened \u00b7 1 unsub\nTo date: 3 emails \u00b7 875 sent \u00b7 49.1% opened \u00b7 1 unsub \u00b7 0.2% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: The higher you climb, the fewer men understand. \u2014 22,235 sent \u00b7 26.7% opened \u00b7 0.30% clicked \u00b7 22 unsubs\nTo date: 3 emails \u00b7 66,714 sent \u00b7 27.4% opened \u00b7 0.43% clicked \u00b7 71 unsubs\nApplications: pending (survey access being added)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
   "camps": {
    "op": {
     "yesterday": {
      "sent": 294,
      "delivered": 294,
-     "opened": 138,
+     "opened": 140,
      "clicked": 0,
      "unsub": 1,
      "bounced": 0,
@@ -347,14 +368,14 @@
      "date": "2026-12-09"
     },
     "to_date": {
-     "sent": 1168,
-     "delivered": 1165,
-     "opened": 514,
+     "sent": 875,
+     "delivered": 873,
+     "opened": 429,
      "clicked": 0,
      "unsub": 1,
-     "bounced": 3,
+     "bounced": 2,
      "complaints": 0,
-     "emails": 4
+     "emails": 3
     },
     "left": 3,
     "next": {
@@ -367,7 +388,7 @@
     "yesterday": {
      "sent": 22235,
      "delivered": 22072,
-     "opened": 5879,
+     "opened": 5892,
      "clicked": 67,
      "unsub": 22,
      "bounced": 160,
@@ -377,14 +398,14 @@
      "date": "2026-12-09"
     },
     "to_date": {
-     "sent": 88923,
-     "delivered": 88213,
-     "opened": 22580,
-     "clicked": 338,
-     "unsub": 76,
-     "bounced": 650,
+     "sent": 66714,
+     "delivered": 66175,
+     "opened": 18104,
+     "clicked": 287,
+     "unsub": 71,
+     "bounced": 492,
      "complaints": 2,
-     "emails": 4
+     "emails": 3
     },
     "left": 3,
     "next": {
