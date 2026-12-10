@@ -14,6 +14,7 @@ TZ = ZoneInfo(CFG["timezone"])            # "yesterday" = midnight to midnight P
 ET = ZoneInfo(CFG["display_timezone"])    # every time on the page is Eastern
 LOC = CFG["location_id"]
 BASE = "https://services.leadconnectorhq.com"
+REPORT_FORMAT = 2   # v2: report "To date" = emails sent through yesterday (not this morning's). Older frozen reports get rebuilt once.
 KEEP = "Nothing published; the page keeps the last good numbers."
 FLAGS = []
 
@@ -256,16 +257,19 @@ def main():
 
     for k, c in camps.items():
         rows = [e for e in emails if e["camp"] == k and e["status"] == "sent"]
-        c["to_date"] = tot(rows)
+        c["to_date"] = tot(rows)                                    # page: every email sent so far
+        c["to_yday"] = tot([r for r in rows if r["date"] <= yday])  # Garrett's report: through the end of yesterday
         y = [e for e in rows if e["date"] == yday]
         c["yesterday"] = {**tot(y), "subject": y[0]["subject"] if y else None, "date": yday}
 
     # ---- frozen morning snapshot: the first run of each Pacific day (the 7am ET run) sets Garrett's report
     report = build_report(camps, apps, yday, now)
     frozen = (prev or {}).get("frozen") or {}
-    if frozen.get("yesterday") != yday:
-        frozen = {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "as_of": et_stamp(now), "yesterday": yday, "report": report,
-                  "camps": {k: {"yesterday": c["yesterday"], "to_date": c["to_date"], "left": c["left"], "next": c["next"]} for k, c in camps.items()},
+    if frozen.get("yesterday") != yday or frozen.get("format") != REPORT_FORMAT:
+        if frozen.get("yesterday") == yday:
+            log(f"Report format changed (v{frozen.get('format', 1)} -> v{REPORT_FORMAT}): rebuilding today's report with current numbers.")
+        frozen = {"format": REPORT_FORMAT, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "as_of": et_stamp(now), "yesterday": yday, "report": report,
+                  "camps": {k: {"yesterday": c["yesterday"], "to_date": c["to_yday"], "left": c["left"], "next": c["next"]} for k, c in camps.items()},
                   "applications": {k: apps.get(k) for k in ("status", "to_date", "yesterday", "from_campaign")}}
         log("Morning snapshot set: today's report is fixed until tomorrow's 7am run.")
     elif (frozen.get("applications") or {}).get("status") == "pending" and apps.get("status") == "ok":
@@ -295,7 +299,7 @@ def main():
 
 def build_report(camps, apps, yday, now):
     op, sv = camps["op"], camps["sv"]
-    return render_report(yday, et_stamp(now), {k: {"yesterday": c["yesterday"], "to_date": c["to_date"], "left": c["left"],
+    return render_report(yday, et_stamp(now), {k: {"yesterday": c["yesterday"], "to_date": c["to_yday"], "left": c["left"],
                                                    "next": c["next"], "enrolled": c["enrolled"]} for k, c in camps.items()}, apps)
 
 

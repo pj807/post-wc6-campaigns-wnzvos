@@ -17,7 +17,7 @@ A one-page scoreboard for the two GHL email campaigns that ran after WarriorCon 
 
 Each update reads GHL (read-only), runs the privacy scan, and publishes `data.json`, `summary.json` and `report.txt`. If GHL errors, returns nothing, or an email's sends go down, the run stops and the page keeps the last good numbers.
 
-**Garrett's report** is set by the first run of each Pacific day (the 7am ET run) and stays fixed until the next morning. The page shows "✓ Ready to send" when today's 7am update arrived, "Not updated yet" before 7:45am ET, and "Out of date" after that.
+**Garrett's report** is set by the first run of each Pacific day (the 7am ET run) and stays fixed until the next morning. Its "To date" lines count only emails sent up to the end of yesterday (the day the report covers), so this morning's 6:00 AM email isn't in them. The page tables still show every email sent so far. The page shows "✓ Ready to send" when today's 7am update arrived, "Not updated yet" before 7:45am ET, and "Out of date" after that.
 
 ## Turning it off
 
