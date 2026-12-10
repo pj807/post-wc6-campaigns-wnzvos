@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T14:37:42Z",
- "as_of": "Dec 10, 9:37am ET",
+ "generated_at": "2026-12-10T14:39:03Z",
+ "as_of": "Dec 10, 9:39am ET",
  "today": "2026-12-10",
  "yesterday": "2026-12-09",
  "day": 4,
@@ -83,7 +83,7 @@
    "to_date": {
     "sent": 88923,
     "delivered": 88213,
-    "opened": 22580,
+    "opened": 22583,
     "clicked": 338,
     "unsub": 76,
     "bounced": 650,
@@ -264,7 +264,7 @@
    "status": "sent",
    "sent": 22209,
    "delivered": 22038,
-   "opened": 4494,
+   "opened": 4497,
    "clicked": 51,
    "unsub": 5,
    "bounced": 158,
