@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T15:27:34Z",
- "as_of": "Dec 10, 10:27am ET",
- "today": "2026-12-10",
- "yesterday": "2026-12-09",
- "day": 4,
+ "generated_at": "2026-12-11T08:32:44Z",
+ "as_of": "Dec 11, 3:32am ET",
+ "today": "2026-12-11",
+ "yesterday": "2026-12-10",
+ "day": 5,
  "days": 7,
  "campaign_start": "2026-12-07",
  "campaign_end": "2026-12-13",
@@ -41,7 +41,7 @@
    "to_date": {
     "sent": 1168,
     "delivered": 1165,
-    "opened": 520,
+    "opened": 560,
     "clicked": 0,
     "unsub": 1,
     "bounced": 3,
@@ -49,26 +49,26 @@
     "emails": 4
    },
    "to_yday": {
-    "sent": 875,
-    "delivered": 873,
-    "opened": 429,
+    "sent": 1168,
+    "delivered": 1165,
+    "opened": 560,
     "clicked": 0,
     "unsub": 1,
-    "bounced": 2,
+    "bounced": 3,
     "complaints": 0,
-    "emails": 3
+    "emails": 4
    },
    "yesterday": {
-    "sent": 294,
-    "delivered": 294,
-    "opened": 140,
+    "sent": 293,
+    "delivered": 292,
+    "opened": 122,
     "clicked": 0,
-    "unsub": 1,
-    "bounced": 0,
+    "unsub": 0,
+    "bounced": 1,
     "complaints": 0,
     "emails": 1,
-    "subject": "What if you're the problem?",
-    "date": "2026-12-09"
+    "subject": "What if there was another story?",
+    "date": "2026-12-10"
    }
   },
   "sv": {
@@ -93,34 +93,34 @@
    "to_date": {
     "sent": 88923,
     "delivered": 88213,
-    "opened": 22744,
-    "clicked": 339,
-    "unsub": 79,
-    "bounced": 650,
-    "complaints": 2,
+    "opened": 24190,
+    "clicked": 341,
+    "unsub": 91,
+    "bounced": 652,
+    "complaints": 3,
     "emails": 4
    },
    "to_yday": {
-    "sent": 66714,
-    "delivered": 66175,
-    "opened": 18104,
-    "clicked": 287,
-    "unsub": 71,
-    "bounced": 492,
-    "complaints": 2,
-    "emails": 3
+    "sent": 88923,
+    "delivered": 88213,
+    "opened": 24190,
+    "clicked": 341,
+    "unsub": 91,
+    "bounced": 652,
+    "complaints": 3,
+    "emails": 4
    },
    "yesterday": {
-    "sent": 22235,
-    "delivered": 22072,
-    "opened": 5892,
-    "clicked": 67,
-    "unsub": 22,
+    "sent": 22209,
+    "delivered": 22038,
+    "opened": 5781,
+    "clicked": 54,
+    "unsub": 14,
     "bounced": 160,
-    "complaints": 1,
+    "complaints": 0,
     "emails": 1,
-    "subject": "The higher you climb, the fewer men understand.",
-    "date": "2026-12-09"
+    "subject": "One conversation can change everything.",
+    "date": "2026-12-10"
    }
   }
  },
@@ -134,7 +134,7 @@
    "status": "sent",
    "sent": 287,
    "delivered": 286,
-   "opened": 149,
+   "opened": 150,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -149,7 +149,7 @@
    "status": "sent",
    "sent": 294,
    "delivered": 293,
-   "opened": 140,
+   "opened": 144,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -164,7 +164,7 @@
    "status": "sent",
    "sent": 294,
    "delivered": 294,
-   "opened": 140,
+   "opened": 144,
    "clicked": 0,
    "unsub": 1,
    "bounced": 0,
@@ -179,7 +179,7 @@
    "status": "sent",
    "sent": 293,
    "delivered": 292,
-   "opened": 91,
+   "opened": 122,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -239,9 +239,9 @@
    "status": "sent",
    "sent": 22228,
    "delivered": 22030,
-   "opened": 6018,
+   "opened": 6078,
    "clicked": 149,
-   "unsub": 27,
+   "unsub": 29,
    "bounced": 165,
    "complaints": 1
   },
@@ -254,11 +254,11 @@
    "status": "sent",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6194,
+   "opened": 6278,
    "clicked": 71,
-   "unsub": 22,
+   "unsub": 24,
    "bounced": 167,
-   "complaints": 0
+   "complaints": 1
   },
   {
    "camp": "sv",
@@ -269,9 +269,9 @@
    "status": "sent",
    "sent": 22235,
    "delivered": 22072,
-   "opened": 5892,
+   "opened": 6053,
    "clicked": 67,
-   "unsub": 22,
+   "unsub": 24,
    "bounced": 160,
    "complaints": 1
   },
@@ -284,10 +284,10 @@
    "status": "sent",
    "sent": 22209,
    "delivered": 22038,
-   "opened": 4640,
-   "clicked": 52,
-   "unsub": 8,
-   "bounced": 158,
+   "opened": 5781,
+   "clicked": 54,
+   "unsub": 14,
+   "bounced": 160,
    "complaints": 0
   },
   {
@@ -339,8 +339,20 @@
  "applications": {
   "survey_name": "Savage Application",
   "since": "2026-12-07",
-  "status": "pending",
-  "why": "The GHL key can't read surveys yet (HTTP 401)."
+  "status": "ok",
+  "to_date": 8,
+  "yesterday": 4,
+  "today": 0,
+  "people": 8,
+  "from_campaign": 2,
+  "by_day": {
+   "2026-12-07": 1,
+   "2026-12-08": 2,
+   "2026-12-09": 1,
+   "2026-12-10": 4
+  },
+  "to_yday": 8,
+  "from_campaign_yday": 2
  },
  "plan_check": {
   "stale": false,
@@ -349,33 +361,33 @@
  "flags": [],
  "frozen": {
   "format": 2,
-  "at": "2026-12-10T15:27:34Z",
-  "as_of": "Dec 10, 10:27am ET",
-  "yesterday": "2026-12-09",
-  "report": "After WarriorCon 6 \u2014 campaigns report for Wed Dec 9 (updated Dec 10, 10:27am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\nSavage: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: What if you're the problem? \u2014 294 sent \u00b7 47.6% opened \u00b7 1 unsub\nTo date: 3 emails \u00b7 875 sent \u00b7 49.1% opened \u00b7 1 unsub \u00b7 0.2% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: The higher you climb, the fewer men understand. \u2014 22,235 sent \u00b7 26.7% opened \u00b7 0.30% clicked \u00b7 22 unsubs\nTo date: 3 emails \u00b7 66,714 sent \u00b7 27.4% opened \u00b7 0.43% clicked \u00b7 71 unsubs\nApplications: pending (survey access being added)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
+  "at": "2026-12-11T08:32:44Z",
+  "as_of": "Dec 11, 3:32am ET",
+  "yesterday": "2026-12-10",
+  "report": "After WarriorCon 6 \u2014 campaigns report for Thu Dec 10 (updated Dec 11, 3:32am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\nSavage: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: What if there was another story? \u2014 293 sent \u00b7 41.8% opened \u00b7 0 unsubs\nTo date: 4 emails \u00b7 1,168 sent \u00b7 48.1% opened \u00b7 1 unsub \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: One conversation can change everything. \u2014 22,209 sent \u00b7 26.2% opened \u00b7 0.25% clicked \u00b7 14 unsubs\nTo date: 4 emails \u00b7 88,923 sent \u00b7 27.4% opened \u00b7 0.39% clicked \u00b7 91 unsubs\nApplications: 4 yesterday \u00b7 8 to date (2 from campaign contacts)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
   "camps": {
    "op": {
     "yesterday": {
-     "sent": 294,
-     "delivered": 294,
-     "opened": 140,
+     "sent": 293,
+     "delivered": 292,
+     "opened": 122,
      "clicked": 0,
-     "unsub": 1,
-     "bounced": 0,
+     "unsub": 0,
+     "bounced": 1,
      "complaints": 0,
      "emails": 1,
-     "subject": "What if you're the problem?",
-     "date": "2026-12-09"
+     "subject": "What if there was another story?",
+     "date": "2026-12-10"
     },
     "to_date": {
-     "sent": 875,
-     "delivered": 873,
-     "opened": 429,
+     "sent": 1168,
+     "delivered": 1165,
+     "opened": 560,
      "clicked": 0,
      "unsub": 1,
-     "bounced": 2,
+     "bounced": 3,
      "complaints": 0,
-     "emails": 3
+     "emails": 4
     },
     "left": 3,
     "next": {
@@ -386,26 +398,26 @@
    },
    "sv": {
     "yesterday": {
-     "sent": 22235,
-     "delivered": 22072,
-     "opened": 5892,
-     "clicked": 67,
-     "unsub": 22,
+     "sent": 22209,
+     "delivered": 22038,
+     "opened": 5781,
+     "clicked": 54,
+     "unsub": 14,
      "bounced": 160,
-     "complaints": 1,
+     "complaints": 0,
      "emails": 1,
-     "subject": "The higher you climb, the fewer men understand.",
-     "date": "2026-12-09"
+     "subject": "One conversation can change everything.",
+     "date": "2026-12-10"
     },
     "to_date": {
-     "sent": 66714,
-     "delivered": 66175,
-     "opened": 18104,
-     "clicked": 287,
-     "unsub": 71,
-     "bounced": 492,
-     "complaints": 2,
-     "emails": 3
+     "sent": 88923,
+     "delivered": 88213,
+     "opened": 24190,
+     "clicked": 341,
+     "unsub": 91,
+     "bounced": 652,
+     "complaints": 3,
+     "emails": 4
     },
     "left": 3,
     "next": {
@@ -416,10 +428,12 @@
    }
   },
   "applications": {
-   "status": "pending",
-   "to_date": null,
-   "yesterday": null,
-   "from_campaign": null
+   "status": "ok",
+   "to_date": 8,
+   "yesterday": 4,
+   "from_campaign": 2,
+   "to_yday": 8,
+   "from_campaign_yday": 2
   }
  }
 }
