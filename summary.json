@@ -1,72 +1,72 @@
 {
- "as_of": "Dec 11, 3:32am ET",
- "yesterday": "2026-12-10",
+ "as_of": "Dec 12, 3:45am ET",
+ "yesterday": "2026-12-11",
  "camps": {
   "op": {
    "yesterday": {
-    "sent": 293,
-    "delivered": 292,
-    "opened": 122,
+    "sent": 292,
+    "delivered": 291,
+    "opened": 118,
     "clicked": 0,
-    "unsub": 0,
+    "unsub": 1,
     "bounced": 1,
     "complaints": 0,
     "emails": 1,
-    "subject": "What if there was another story?",
-    "date": "2026-12-10"
+    "subject": "Nothing changes until you make a move.",
+    "date": "2026-12-11"
    },
    "to_date": {
-    "sent": 1168,
-    "delivered": 1165,
-    "opened": 560,
+    "sent": 1460,
+    "delivered": 1456,
+    "opened": 686,
     "clicked": 0,
-    "unsub": 1,
-    "bounced": 3,
+    "unsub": 2,
+    "bounced": 4,
     "complaints": 0,
-    "emails": 4
+    "emails": 5
    },
-   "left": 3,
+   "left": 2,
    "next": {
-    "date": "2026-12-11",
-    "subject": "Nothing changes until you make a move.",
-    "label": "Fri Dec 11, 6:00 AM ET"
+    "date": "2026-12-12",
+    "subject": "Stack for POWER. Attack for PRODUCTION.",
+    "label": "Sat Dec 12, 6:00 AM ET"
    }
   },
   "sv": {
    "yesterday": {
-    "sent": 22209,
-    "delivered": 22038,
-    "opened": 5781,
-    "clicked": 54,
-    "unsub": 14,
-    "bounced": 160,
+    "sent": 22193,
+    "delivered": 22030,
+    "opened": 5899,
+    "clicked": 61,
+    "unsub": 18,
+    "bounced": 163,
     "complaints": 0,
     "emails": 1,
-    "subject": "One conversation can change everything.",
-    "date": "2026-12-10"
+    "subject": "We are not getting together to talk about winning.",
+    "date": "2026-12-11"
    },
    "to_date": {
-    "sent": 88923,
-    "delivered": 88213,
-    "opened": 24190,
-    "clicked": 341,
-    "unsub": 91,
-    "bounced": 652,
+    "sent": 111116,
+    "delivered": 110245,
+    "opened": 30612,
+    "clicked": 403,
+    "unsub": 122,
+    "bounced": 816,
     "complaints": 3,
-    "emails": 4
+    "emails": 5
    },
-   "left": 3,
+   "left": 2,
    "next": {
-    "date": "2026-12-11",
-    "subject": "We are not getting together to talk about winning.",
-    "label": "Fri Dec 11, 6:00 AM ET"
+    "date": "2026-12-12",
+    "subject": "You've proven you can build. Now what?",
+    "label": "Sat Dec 12, 6:00 AM ET"
    }
   }
  },
  "applications": {
   "status": "ok",
   "to_date": 8,
-  "yesterday": 4,
+  "yesterday": 0,
   "from_campaign": 2,
   "to_yday": 8,
   "from_campaign_yday": 2

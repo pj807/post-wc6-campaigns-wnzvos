@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T04:14:35Z",
- "as_of": "Dec 11, 11:14pm ET",
- "today": "2026-12-11",
- "yesterday": "2026-12-10",
- "day": 5,
+ "generated_at": "2026-12-12T08:45:51Z",
+ "as_of": "Dec 12, 3:45am ET",
+ "today": "2026-12-12",
+ "yesterday": "2026-12-11",
+ "day": 6,
  "days": 7,
  "campaign_start": "2026-12-07",
  "campaign_end": "2026-12-13",
@@ -41,7 +41,7 @@
    "to_date": {
     "sent": 1460,
     "delivered": 1456,
-    "opened": 682,
+    "opened": 686,
     "clicked": 0,
     "unsub": 2,
     "bounced": 4,
@@ -49,26 +49,26 @@
     "emails": 5
    },
    "to_yday": {
-    "sent": 1168,
-    "delivered": 1165,
-    "opened": 566,
+    "sent": 1460,
+    "delivered": 1456,
+    "opened": 686,
     "clicked": 0,
-    "unsub": 1,
-    "bounced": 3,
+    "unsub": 2,
+    "bounced": 4,
     "complaints": 0,
-    "emails": 4
+    "emails": 5
    },
    "yesterday": {
-    "sent": 293,
-    "delivered": 292,
-    "opened": 126,
+    "sent": 292,
+    "delivered": 291,
+    "opened": 118,
     "clicked": 0,
-    "unsub": 0,
+    "unsub": 1,
     "bounced": 1,
     "complaints": 0,
     "emails": 1,
-    "subject": "What if there was another story?",
-    "date": "2026-12-10"
+    "subject": "Nothing changes until you make a move.",
+    "date": "2026-12-11"
    }
   },
   "sv": {
@@ -93,34 +93,34 @@
    "to_date": {
     "sent": 111116,
     "delivered": 110245,
-    "opened": 30340,
+    "opened": 30612,
     "clicked": 403,
-    "unsub": 116,
+    "unsub": 122,
     "bounced": 816,
     "complaints": 3,
     "emails": 5
    },
    "to_yday": {
-    "sent": 88923,
-    "delivered": 88215,
-    "opened": 24624,
-    "clicked": 342,
-    "unsub": 100,
-    "bounced": 653,
+    "sent": 111116,
+    "delivered": 110245,
+    "opened": 30612,
+    "clicked": 403,
+    "unsub": 122,
+    "bounced": 816,
     "complaints": 3,
-    "emails": 4
+    "emails": 5
    },
    "yesterday": {
-    "sent": 22209,
-    "delivered": 22039,
-    "opened": 6019,
-    "clicked": 55,
-    "unsub": 17,
-    "bounced": 161,
+    "sent": 22193,
+    "delivered": 22030,
+    "opened": 5899,
+    "clicked": 61,
+    "unsub": 18,
+    "bounced": 163,
     "complaints": 0,
     "emails": 1,
-    "subject": "One conversation can change everything.",
-    "date": "2026-12-10"
+    "subject": "We are not getting together to talk about winning.",
+    "date": "2026-12-11"
    }
   }
  },
@@ -164,7 +164,7 @@
    "status": "sent",
    "sent": 294,
    "delivered": 294,
-   "opened": 144,
+   "opened": 145,
    "clicked": 0,
    "unsub": 1,
    "bounced": 0,
@@ -179,7 +179,7 @@
    "status": "sent",
    "sent": 293,
    "delivered": 292,
-   "opened": 126,
+   "opened": 127,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -194,7 +194,7 @@
    "status": "sent",
    "sent": 292,
    "delivered": 291,
-   "opened": 116,
+   "opened": 118,
    "clicked": 0,
    "unsub": 1,
    "bounced": 1,
@@ -239,9 +239,9 @@
    "status": "sent",
    "sent": 22228,
    "delivered": 22031,
-   "opened": 6123,
+   "opened": 6137,
    "clicked": 149,
-   "unsub": 31,
+   "unsub": 32,
    "bounced": 165,
    "complaints": 1
   },
@@ -254,9 +254,9 @@
    "status": "sent",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6330,
+   "opened": 6347,
    "clicked": 71,
-   "unsub": 26,
+   "unsub": 27,
    "bounced": 167,
    "complaints": 1
   },
@@ -269,9 +269,9 @@
    "status": "sent",
    "sent": 22235,
    "delivered": 22072,
-   "opened": 6152,
+   "opened": 6180,
    "clicked": 67,
-   "unsub": 26,
+   "unsub": 27,
    "bounced": 160,
    "complaints": 1
   },
@@ -284,9 +284,9 @@
    "status": "sent",
    "sent": 22209,
    "delivered": 22039,
-   "opened": 6019,
+   "opened": 6049,
    "clicked": 55,
-   "unsub": 17,
+   "unsub": 18,
    "bounced": 161,
    "complaints": 0
   },
@@ -299,9 +299,9 @@
    "status": "sent",
    "sent": 22193,
    "delivered": 22030,
-   "opened": 5716,
+   "opened": 5899,
    "clicked": 61,
-   "unsub": 16,
+   "unsub": 18,
    "bounced": 163,
    "complaints": 0
   },
@@ -341,7 +341,7 @@
   "since": "2026-12-07",
   "status": "ok",
   "to_date": 8,
-  "yesterday": 4,
+  "yesterday": 0,
   "today": 0,
   "people": 8,
   "from_campaign": 2,
@@ -361,76 +361,76 @@
  "flags": [],
  "frozen": {
   "format": 2,
-  "at": "2026-12-11T08:32:44Z",
-  "as_of": "Dec 11, 3:32am ET",
-  "yesterday": "2026-12-10",
-  "report": "After WarriorCon 6 \u2014 campaigns report for Thu Dec 10 (updated Dec 11, 3:32am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\nSavage: 3 emails \u2014 next: Fri Dec 11, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: What if there was another story? \u2014 293 sent \u00b7 41.8% opened \u00b7 0 unsubs\nTo date: 4 emails \u00b7 1,168 sent \u00b7 48.1% opened \u00b7 1 unsub \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: One conversation can change everything. \u2014 22,209 sent \u00b7 26.2% opened \u00b7 0.25% clicked \u00b7 14 unsubs\nTo date: 4 emails \u00b7 88,923 sent \u00b7 27.4% opened \u00b7 0.39% clicked \u00b7 91 unsubs\nApplications: 4 yesterday \u00b7 8 to date (2 from campaign contacts)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
+  "at": "2026-12-12T08:45:51Z",
+  "as_of": "Dec 12, 3:45am ET",
+  "yesterday": "2026-12-11",
+  "report": "After WarriorCon 6 \u2014 campaigns report for Fri Dec 11 (updated Dec 12, 3:45am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 2 emails \u2014 next: Sat Dec 12, 6:00 AM ET\nSavage: 2 emails \u2014 next: Sat Dec 12, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: Nothing changes until you make a move. \u2014 292 sent \u00b7 40.5% opened \u00b7 1 unsub\nTo date: 5 emails \u00b7 1,460 sent \u00b7 47.1% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: We are not getting together to talk about winning. \u2014 22,193 sent \u00b7 26.8% opened \u00b7 0.28% clicked \u00b7 18 unsubs\nTo date: 5 emails \u00b7 111,116 sent \u00b7 27.8% opened \u00b7 0.37% clicked \u00b7 122 unsubs\nApplications: 0 yesterday \u00b7 8 to date (2 from campaign contacts)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
   "camps": {
    "op": {
     "yesterday": {
-     "sent": 293,
-     "delivered": 292,
-     "opened": 122,
+     "sent": 292,
+     "delivered": 291,
+     "opened": 118,
      "clicked": 0,
-     "unsub": 0,
+     "unsub": 1,
      "bounced": 1,
      "complaints": 0,
      "emails": 1,
-     "subject": "What if there was another story?",
-     "date": "2026-12-10"
+     "subject": "Nothing changes until you make a move.",
+     "date": "2026-12-11"
     },
     "to_date": {
-     "sent": 1168,
-     "delivered": 1165,
-     "opened": 560,
+     "sent": 1460,
+     "delivered": 1456,
+     "opened": 686,
      "clicked": 0,
-     "unsub": 1,
-     "bounced": 3,
+     "unsub": 2,
+     "bounced": 4,
      "complaints": 0,
-     "emails": 4
+     "emails": 5
     },
-    "left": 3,
+    "left": 2,
     "next": {
-     "date": "2026-12-11",
-     "subject": "Nothing changes until you make a move.",
-     "label": "Fri Dec 11, 6:00 AM ET"
+     "date": "2026-12-12",
+     "subject": "Stack for POWER. Attack for PRODUCTION.",
+     "label": "Sat Dec 12, 6:00 AM ET"
     }
    },
    "sv": {
     "yesterday": {
-     "sent": 22209,
-     "delivered": 22038,
-     "opened": 5781,
-     "clicked": 54,
-     "unsub": 14,
-     "bounced": 160,
+     "sent": 22193,
+     "delivered": 22030,
+     "opened": 5899,
+     "clicked": 61,
+     "unsub": 18,
+     "bounced": 163,
      "complaints": 0,
      "emails": 1,
-     "subject": "One conversation can change everything.",
-     "date": "2026-12-10"
+     "subject": "We are not getting together to talk about winning.",
+     "date": "2026-12-11"
     },
     "to_date": {
-     "sent": 88923,
-     "delivered": 88213,
-     "opened": 24190,
-     "clicked": 341,
-     "unsub": 91,
-     "bounced": 652,
+     "sent": 111116,
+     "delivered": 110245,
+     "opened": 30612,
+     "clicked": 403,
+     "unsub": 122,
+     "bounced": 816,
      "complaints": 3,
-     "emails": 4
+     "emails": 5
     },
-    "left": 3,
+    "left": 2,
     "next": {
-     "date": "2026-12-11",
-     "subject": "We are not getting together to talk about winning.",
-     "label": "Fri Dec 11, 6:00 AM ET"
+     "date": "2026-12-12",
+     "subject": "You've proven you can build. Now what?",
+     "label": "Sat Dec 12, 6:00 AM ET"
     }
    }
   },
   "applications": {
    "status": "ok",
    "to_date": 8,
-   "yesterday": 4,
+   "yesterday": 0,
    "from_campaign": 2,
    "to_yday": 8,
    "from_campaign_yday": 2
