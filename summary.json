@@ -1,65 +1,65 @@
 {
- "as_of": "Dec 12, 3:45am ET",
- "yesterday": "2026-12-11",
+ "as_of": "Dec 13, 4:59am ET",
+ "yesterday": "2026-12-12",
  "camps": {
   "op": {
    "yesterday": {
-    "sent": 292,
-    "delivered": 291,
-    "opened": 118,
+    "sent": 291,
+    "delivered": 290,
+    "opened": 112,
     "clicked": 0,
-    "unsub": 1,
+    "unsub": 0,
     "bounced": 1,
     "complaints": 0,
     "emails": 1,
-    "subject": "Nothing changes until you make a move.",
-    "date": "2026-12-11"
+    "subject": "Stack for POWER. Attack for PRODUCTION.",
+    "date": "2026-12-12"
    },
    "to_date": {
-    "sent": 1460,
-    "delivered": 1456,
-    "opened": 686,
+    "sent": 1751,
+    "delivered": 1746,
+    "opened": 807,
     "clicked": 0,
     "unsub": 2,
-    "bounced": 4,
+    "bounced": 5,
     "complaints": 0,
-    "emails": 5
+    "emails": 6
    },
-   "left": 2,
+   "left": 1,
    "next": {
-    "date": "2026-12-12",
-    "subject": "Stack for POWER. Attack for PRODUCTION.",
-    "label": "Sat Dec 12, 6:00 AM ET"
+    "date": "2026-12-13",
+    "subject": "Your next Weekly War begins today.",
+    "label": "Sun Dec 13, 6:00 AM ET"
    }
   },
   "sv": {
    "yesterday": {
-    "sent": 22193,
-    "delivered": 22030,
-    "opened": 5899,
-    "clicked": 61,
-    "unsub": 18,
-    "bounced": 163,
+    "sent": 22173,
+    "delivered": 22006,
+    "opened": 5563,
+    "clicked": 55,
+    "unsub": 9,
+    "bounced": 164,
     "complaints": 0,
     "emails": 1,
-    "subject": "We are not getting together to talk about winning.",
-    "date": "2026-12-11"
+    "subject": "You've proven you can build. Now what?",
+    "date": "2026-12-12"
    },
    "to_date": {
-    "sent": 111116,
-    "delivered": 110245,
-    "opened": 30612,
-    "clicked": 403,
-    "unsub": 122,
-    "bounced": 816,
+    "sent": 133289,
+    "delivered": 132250,
+    "opened": 36786,
+    "clicked": 461,
+    "unsub": 139,
+    "bounced": 981,
     "complaints": 3,
-    "emails": 5
+    "emails": 6
    },
-   "left": 2,
+   "left": 1,
    "next": {
-    "date": "2026-12-12",
-    "subject": "You've proven you can build. Now what?",
-    "label": "Sat Dec 12, 6:00 AM ET"
+    "date": "2026-12-13",
+    "subject": "Who will you stand beside in 2027?",
+    "label": "Sun Dec 13, 6:00 AM ET"
    }
   }
  },
