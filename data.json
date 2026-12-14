@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T07:03:13Z",
- "as_of": "Dec 14, 2:03am ET",
- "today": "2026-12-13",
- "yesterday": "2026-12-12",
+ "generated_at": "2026-12-14T10:45:05Z",
+ "as_of": "Dec 14, 5:45am ET",
+ "today": "2026-12-14",
+ "yesterday": "2026-12-13",
  "day": 7,
  "days": 7,
  "campaign_start": "2026-12-07",
@@ -45,26 +45,26 @@
     "emails": 7
    },
    "to_yday": {
-    "sent": 1751,
-    "delivered": 1746,
-    "opened": 821,
+    "sent": 2042,
+    "delivered": 2036,
+    "opened": 928,
     "clicked": 0,
     "unsub": 2,
-    "bounced": 5,
+    "bounced": 6,
     "complaints": 0,
-    "emails": 6
+    "emails": 7
    },
    "yesterday": {
     "sent": 291,
     "delivered": 290,
-    "opened": 121,
+    "opened": 107,
     "clicked": 0,
     "unsub": 0,
     "bounced": 1,
     "complaints": 0,
     "emails": 1,
-    "subject": "Stack for POWER. Attack for PRODUCTION.",
-    "date": "2026-12-12"
+    "subject": "Your next Weekly War begins today.",
+    "date": "2026-12-13"
    }
   },
   "sv": {
@@ -85,34 +85,34 @@
    "to_date": {
     "sent": 155452,
     "delivered": 154243,
-    "opened": 42998,
-    "clicked": 515,
+    "opened": 43132,
+    "clicked": 518,
     "unsub": 167,
     "bounced": 1145,
     "complaints": 3,
     "emails": 7
    },
    "to_yday": {
-    "sent": 133289,
-    "delivered": 132249,
-    "opened": 37365,
-    "clicked": 464,
-    "unsub": 156,
-    "bounced": 982,
+    "sent": 155452,
+    "delivered": 154243,
+    "opened": 43132,
+    "clicked": 518,
+    "unsub": 167,
+    "bounced": 1145,
     "complaints": 3,
-    "emails": 6
+    "emails": 7
    },
    "yesterday": {
-    "sent": 22173,
-    "delivered": 22005,
-    "opened": 5877,
-    "clicked": 57,
-    "unsub": 12,
-    "bounced": 165,
+    "sent": 22163,
+    "delivered": 21994,
+    "opened": 5712,
+    "clicked": 53,
+    "unsub": 11,
+    "bounced": 163,
     "complaints": 0,
     "emails": 1,
-    "subject": "You've proven you can build. Now what?",
-    "date": "2026-12-12"
+    "subject": "Who will you stand beside in 2027?",
+    "date": "2026-12-13"
    }
   }
  },
@@ -231,7 +231,7 @@
    "status": "sent",
    "sent": 22228,
    "delivered": 22031,
-   "opened": 6212,
+   "opened": 6213,
    "clicked": 149,
    "unsub": 36,
    "bounced": 165,
@@ -246,7 +246,7 @@
    "status": "sent",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6419,
+   "opened": 6422,
    "clicked": 71,
    "unsub": 30,
    "bounced": 167,
@@ -276,7 +276,7 @@
    "status": "sent",
    "sent": 22209,
    "delivered": 22039,
-   "opened": 6242,
+   "opened": 6252,
    "clicked": 55,
    "unsub": 22,
    "bounced": 161,
@@ -291,8 +291,8 @@
    "status": "sent",
    "sent": 22193,
    "delivered": 22029,
-   "opened": 6321,
-   "clicked": 65,
+   "opened": 6335,
+   "clicked": 66,
    "unsub": 24,
    "bounced": 164,
    "complaints": 0
@@ -306,7 +306,7 @@
    "status": "sent",
    "sent": 22173,
    "delivered": 22005,
-   "opened": 5877,
+   "opened": 5904,
    "clicked": 57,
    "unsub": 12,
    "bounced": 165,
@@ -321,8 +321,8 @@
    "status": "sent",
    "sent": 22163,
    "delivered": 21994,
-   "opened": 5633,
-   "clicked": 51,
+   "opened": 5712,
+   "clicked": 53,
    "unsub": 11,
    "bounced": 163,
    "complaints": 0
@@ -353,70 +353,62 @@
  "flags": [],
  "frozen": {
   "format": 2,
-  "at": "2026-12-13T09:59:54Z",
-  "as_of": "Dec 13, 4:59am ET",
-  "yesterday": "2026-12-12",
-  "report": "After WarriorCon 6 \u2014 campaigns report for Sat Dec 12 (updated Dec 13, 4:59am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 1 email \u2014 next: Sun Dec 13, 6:00 AM ET\nSavage: 1 email \u2014 next: Sun Dec 13, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: Stack for POWER. Attack for PRODUCTION. \u2014 291 sent \u00b7 38.6% opened \u00b7 0 unsubs\nTo date: 6 emails \u00b7 1,751 sent \u00b7 46.2% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: You've proven you can build. Now what? \u2014 22,173 sent \u00b7 25.3% opened \u00b7 0.25% clicked \u00b7 9 unsubs\nTo date: 6 emails \u00b7 133,289 sent \u00b7 27.8% opened \u00b7 0.35% clicked \u00b7 139 unsubs\nApplications: 0 yesterday \u00b7 8 to date (2 from campaign contacts)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
+  "at": "2026-12-14T10:45:05Z",
+  "as_of": "Dec 14, 5:45am ET",
+  "yesterday": "2026-12-13",
+  "report": "After WarriorCon 6 \u2014 campaigns report for Sun Dec 13 (updated Dec 14, 5:45am ET)\n\nLEFT TO SEND (until Dec 13)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: Your next Weekly War begins today. \u2014 291 sent \u00b7 36.9% opened \u00b7 0 unsubs\nTo date: 7 emails \u00b7 2,042 sent \u00b7 45.6% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: Who will you stand beside in 2027? \u2014 22,163 sent \u00b7 26.0% opened \u00b7 0.24% clicked \u00b7 11 unsubs\nTo date: 7 emails \u00b7 155,452 sent \u00b7 28.0% opened \u00b7 0.34% clicked \u00b7 167 unsubs\nApplications: 0 yesterday \u00b7 8 to date (2 from campaign contacts)\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
   "camps": {
    "op": {
     "yesterday": {
      "sent": 291,
      "delivered": 290,
-     "opened": 112,
+     "opened": 107,
      "clicked": 0,
      "unsub": 0,
      "bounced": 1,
      "complaints": 0,
      "emails": 1,
-     "subject": "Stack for POWER. Attack for PRODUCTION.",
-     "date": "2026-12-12"
+     "subject": "Your next Weekly War begins today.",
+     "date": "2026-12-13"
     },
     "to_date": {
-     "sent": 1751,
-     "delivered": 1746,
-     "opened": 807,
+     "sent": 2042,
+     "delivered": 2036,
+     "opened": 928,
      "clicked": 0,
      "unsub": 2,
-     "bounced": 5,
+     "bounced": 6,
      "complaints": 0,
-     "emails": 6
+     "emails": 7
     },
-    "left": 1,
-    "next": {
-     "date": "2026-12-13",
-     "subject": "Your next Weekly War begins today.",
-     "label": "Sun Dec 13, 6:00 AM ET"
-    }
+    "left": 0,
+    "next": null
    },
    "sv": {
     "yesterday": {
-     "sent": 22173,
-     "delivered": 22006,
-     "opened": 5563,
-     "clicked": 55,
-     "unsub": 9,
-     "bounced": 164,
+     "sent": 22163,
+     "delivered": 21994,
+     "opened": 5712,
+     "clicked": 53,
+     "unsub": 11,
+     "bounced": 163,
      "complaints": 0,
      "emails": 1,
-     "subject": "You've proven you can build. Now what?",
-     "date": "2026-12-12"
+     "subject": "Who will you stand beside in 2027?",
+     "date": "2026-12-13"
     },
     "to_date": {
-     "sent": 133289,
-     "delivered": 132250,
-     "opened": 36786,
-     "clicked": 461,
-     "unsub": 139,
-     "bounced": 981,
+     "sent": 155452,
+     "delivered": 154243,
+     "opened": 43132,
+     "clicked": 518,
+     "unsub": 167,
+     "bounced": 1145,
      "complaints": 3,
-     "emails": 6
+     "emails": 7
     },
-    "left": 1,
-    "next": {
-     "date": "2026-12-13",
-     "subject": "Who will you stand beside in 2027?",
-     "label": "Sun Dec 13, 6:00 AM ET"
-    }
+    "left": 0,
+    "next": null
    }
   },
   "applications": {

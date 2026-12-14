@@ -1,66 +1,58 @@
 {
- "as_of": "Dec 13, 4:59am ET",
- "yesterday": "2026-12-12",
+ "as_of": "Dec 14, 5:45am ET",
+ "yesterday": "2026-12-13",
  "camps": {
   "op": {
    "yesterday": {
     "sent": 291,
     "delivered": 290,
-    "opened": 112,
+    "opened": 107,
     "clicked": 0,
     "unsub": 0,
     "bounced": 1,
     "complaints": 0,
     "emails": 1,
-    "subject": "Stack for POWER. Attack for PRODUCTION.",
-    "date": "2026-12-12"
+    "subject": "Your next Weekly War begins today.",
+    "date": "2026-12-13"
    },
    "to_date": {
-    "sent": 1751,
-    "delivered": 1746,
-    "opened": 807,
+    "sent": 2042,
+    "delivered": 2036,
+    "opened": 928,
     "clicked": 0,
     "unsub": 2,
-    "bounced": 5,
+    "bounced": 6,
     "complaints": 0,
-    "emails": 6
+    "emails": 7
    },
-   "left": 1,
-   "next": {
-    "date": "2026-12-13",
-    "subject": "Your next Weekly War begins today.",
-    "label": "Sun Dec 13, 6:00 AM ET"
-   }
+   "left": 0,
+   "next": null
   },
   "sv": {
    "yesterday": {
-    "sent": 22173,
-    "delivered": 22006,
-    "opened": 5563,
-    "clicked": 55,
-    "unsub": 9,
-    "bounced": 164,
+    "sent": 22163,
+    "delivered": 21994,
+    "opened": 5712,
+    "clicked": 53,
+    "unsub": 11,
+    "bounced": 163,
     "complaints": 0,
     "emails": 1,
-    "subject": "You've proven you can build. Now what?",
-    "date": "2026-12-12"
+    "subject": "Who will you stand beside in 2027?",
+    "date": "2026-12-13"
    },
    "to_date": {
-    "sent": 133289,
-    "delivered": 132250,
-    "opened": 36786,
-    "clicked": 461,
-    "unsub": 139,
-    "bounced": 981,
+    "sent": 155452,
+    "delivered": 154243,
+    "opened": 43132,
+    "clicked": 518,
+    "unsub": 167,
+    "bounced": 1145,
     "complaints": 3,
-    "emails": 6
+    "emails": 7
    },
-   "left": 1,
-   "next": {
-    "date": "2026-12-13",
-    "subject": "Who will you stand beside in 2027?",
-    "label": "Sun Dec 13, 6:00 AM ET"
-   }
+   "left": 0,
+   "next": null
   }
  },
  "applications": {
