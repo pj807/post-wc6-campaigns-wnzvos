@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T14:13:55Z",
- "as_of": "Dec 14, 9:13am ET",
+ "generated_at": "2026-12-14T14:15:47Z",
+ "as_of": "Dec 14, 9:15am ET",
  "today": "2026-12-14",
  "yesterday": "2026-12-13",
  "day": 8,
@@ -38,7 +38,7 @@
    "to_date": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 931,
+    "opened": 932,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -48,7 +48,7 @@
    "to_yday": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 931,
+    "opened": 932,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -58,7 +58,7 @@
    "yesterday": {
     "sent": 291,
     "delivered": 290,
-    "opened": 109,
+    "opened": 110,
     "clicked": 0,
     "unsub": 0,
     "bounced": 1,
@@ -87,7 +87,7 @@
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 43269,
+    "opened": 43270,
     "clicked": 520,
     "unsub": 167,
     "bounced": 1146,
@@ -97,7 +97,7 @@
    "to_yday": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 43269,
+    "opened": 43270,
     "clicked": 520,
     "unsub": 167,
     "bounced": 1146,
@@ -351,7 +351,7 @@
    "time": "6:00 AM ET",
    "sent": 291,
    "delivered": 290,
-   "opened": 109,
+   "opened": 110,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -399,7 +399,7 @@
    "time": "6:00 AM ET",
    "sent": 22235,
    "delivered": 22072,
-   "opened": 6297,
+   "opened": 6298,
    "clicked": 67,
    "unsub": 32,
    "bounced": 160,
