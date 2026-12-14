@@ -79,6 +79,7 @@
   .seg button+button{border-left:1px solid var(--line)}
   .seg button.on{background:var(--red);color:#fff}
   .rng{font-size:12px;color:var(--muted);margin-top:10px}
+  .rng.tr{margin:4px 0 10px;color:var(--soft)}
 
   .msgs{border:1px solid var(--line);overflow-x:auto}
   .msgs table{width:100%;border-collapse:collapse;font-size:13px;min-width:820px}
@@ -133,7 +134,7 @@
 <div class="newver" id="newBar" hidden><span id="newTxt">New data in.</span><button id="newBtn" type="button">Show</button></div>
 <div class="wrap">
   <div class="bar">
-    <span class="ver" id="ver">v1.1</span>
+    <span class="ver" id="ver">v1.1.1</span>
     <div class="stamp">Last updated (ET)<strong id="asof">—</strong><span class="nxt" id="nxt"></span></div>
   </div>
 
@@ -165,16 +166,6 @@
   </section>
 
   <section>
-    <h2>Emails <em>sent so far</em></h2>
-    <p class="sub">One row per email step in GHL (matched by step, not subject, so One Pivot's Dec 7 and Dec 8 emails stay separate). Each email's numbers keep growing as people open and click.</p>
-    <div class="msgs"><table>
-      <thead><tr><th>Email</th><th>Sent</th><th>Delivered</th><th>Opened</th><th>Clicked</th><th>Unsub</th><th>Bounced</th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table></div>
-    <p class="note">Rates are out of delivered (opened, clicked, unsubscribed) and out of sent (bounced), the same way GHL calculates them. Open rates include Apple Mail auto-opens, so clicks are the more reliable signal. Red = unsubscribes over <span id="thU">0.5</span>% or bounces over <span id="thB">2</span>%.</p>
-  </section>
-
-  <section>
     <h2>Savage <em>applications</em></h2>
     <p class="sub" id="appSub">Submissions of the "Savage Application" survey (Begin Application on savagemodernman.com, linked from the video series), since Dec 7. Totals only.</p>
     <div id="apps"></div>
@@ -187,6 +178,17 @@
     <div class="lgrid" id="left"></div>
   </section>
 
+  <section>
+    <h2>Emails <em>sent so far</em></h2>
+    <div class="rng tr" id="rngT" aria-live="polite"></div>
+    <p class="sub">One row per email step in GHL (matched by step, not subject, so One Pivot's Dec 7 and Dec 8 emails stay separate). Each email's numbers keep growing as people open and click.</p>
+    <div class="msgs"><table>
+      <thead><tr><th>Email</th><th>Sent</th><th>Delivered</th><th>Opened</th><th>Clicked</th><th>Unsub</th><th>Bounced</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <p class="note">Rates are out of delivered (opened, clicked, unsubscribed) and out of sent (bounced), the same way GHL calculates them. Open rates include Apple Mail auto-opens, so clicks are the more reliable signal. Red = unsubscribes over <span id="thU">0.5</span>% or bounces over <span id="thB">2</span>%.</p>
+  </section>
+
   <footer id="foot">
     Numbers come from GoHighLevel (read-only) four times a day: by 7:00 AM, 1:00 PM, 7:00 PM and 1:00 AM ET. "Yesterday" is midnight to midnight Pacific. Totals only: no names, emails or phone numbers.<br>
     Please don't share this link.
@@ -195,7 +197,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const PAGE_VERSION = '1.1';
+const PAGE_VERSION = '1.1.1';
 const ET_TZ = 'America/New_York', PT_TZ = 'America/Los_Angeles';
 const $ = id => document.getElementById(id);
 const N = n => Number(n || 0).toLocaleString('en-US');
@@ -296,6 +298,7 @@ function renderCamps() {
       <div class="cs">${N(c.to_date.emails)} of ${c.planned} emails sent · ${esc(c.audience)}</div><div class="stats">${h}</div></div>`;
   };
   $('camps').innerHTML = KEYS().map(k => card(D.campaigns[k])).join('');
+  $('rngT').textContent = 'Showing: ' + rangeLabel();
   $('rng').textContent = 'Showing: ' + rangeLabel() + ' (by the day each email was sent).';
 }
 

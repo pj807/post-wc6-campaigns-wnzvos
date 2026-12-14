@@ -2,6 +2,11 @@
 
 The version only changes when the page itself changes. Data refreshes keep the same version.
 
+## v1.1.1 · Emails table moved to the bottom · Dec 14, 2026
+
+- Emails sent so far moved to the bottom of the page, after What's left.
+- A "Showing:" line under that heading says which date filter is active.
+
 ## v1.1 · Trial Recapture and Card Failure · Dec 14, 2026
 
 - Two new campaigns: Trial Recapture (36 men) and Card Failure (14 men), Dec 11-17, with click rates.
