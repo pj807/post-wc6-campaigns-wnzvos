@@ -1,7 +1,7 @@
 # Refreshes the dashboard numbers every 6 hours (data ready by 7am, 1pm, 7pm and 1am ET), and on demand ("Run workflow" on the Actions tab).
 # Same schedule as the WC6 dashboard. GitHub schedules use UTC; December is EST (UTC-5). Each run starts 45 minutes early
 # because GitHub often starts scheduled runs late.
-# After the Dec 14 7am ET report (covering Dec 13), disable this: gh workflow disable "Daily refresh" -R <this repo>
+# After the Dec 18 7am ET report (covering Dec 17), disable this: gh workflow disable "Daily refresh" -R <this repo>
 name: Daily refresh
 
 on:

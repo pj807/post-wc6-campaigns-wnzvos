@@ -1,8 +1,10 @@
-After WarriorCon 6 — campaigns report for Sun Dec 13 (updated Dec 14, 5:45am ET)
+After WarriorCon 6 — campaigns report for Sun Dec 13 (updated Dec 14, 5:45am ET; Trial Recapture + Card Failure 9:13am ET)
 
-LEFT TO SEND (until Dec 13)
+LEFT TO SEND (until Dec 17)
 One Pivot: 0 emails — all sent
 Savage: 0 emails — all sent
+Trial Recapture: 3 emails — next: Tue Dec 15, 6:00 AM ET
+Card Failure: 3 emails — next: Tue Dec 15, 6:00 AM ET
 
 WC6 + ONE PIVOT (315 graduates with the app)
 Yesterday: Your next Weekly War begins today. — 291 sent · 36.9% opened · 0 unsubs
@@ -12,5 +14,13 @@ SAVAGE SYNDICATE (23,944 men)
 Yesterday: Who will you stand beside in 2027? — 22,163 sent · 26.0% opened · 0.24% clicked · 11 unsubs
 To date: 7 emails · 155,452 sent · 28.0% opened · 0.34% clicked · 167 unsubs
 Applications: 0 yesterday · 8 to date (2 from campaign contacts)
+
+TRIAL RECAPTURE (36 men whose trial ended)
+Yesterday: (ONE PIVOT) - What Do You Do With the Noise? — 25 sent · 56.0% opened · 0.00% clicked · 0 unsubs
+To date: 3 emails · 85 sent · 52.9% opened · 3.53% clicked · Reactivated: 3
+
+CARD FAILURE (14 men whose payment failed)
+Yesterday: (ONE PIVOT) - Life Hasn't Stopped. — 12 sent · 16.7% opened · 0.00% clicked · 0 unsubs
+To date: 3 emails · 38 sent · 26.3% opened · 0.00% clicked · Card fixed: pending
 
 (One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)

@@ -1,7 +1,4 @@
 [
-  {"version": "1.0", "date": "2026-12-10", "title": "First version",
-   "items": ["One Pivot and Savage Syndicate email campaigns (Dec 7-13), one row per GHL email step.",
-             "Garrett's daily report with Copy button, set by the 7:00 AM ET update.",
-             "Savage applications (Savage Application survey): pending until the GHL key can read surveys.",
-             "What's left per campaign, with next send time in ET and a warning if a workflow is edited."]}
+  {"version": "1.1", "date": "2026-12-14", "title": "Trial Recapture and Card Failure", "items": ["Two new campaigns: Trial Recapture (36 men) and Card Failure (14 men), Dec 11-17, with click rates.", "Trial Recapture shows Reactivated: men whose sub_power tag came back after they entered the campaign.", "Card Failure shows Card fixed: pending until its source is confirmed.", "Garrett's report and What's left cover all four campaigns. The last report is Dec 18, 7:00 AM ET."]},
+  {"version": "1.0", "date": "2026-12-10", "title": "First version", "items": ["One Pivot and Savage Syndicate email campaigns (Dec 7-13), one row per GHL email step.", "Garrett's daily report with Copy button, set by the 7:00 AM ET update.", "Savage applications (Savage Application survey): pending until the GHL key can read surveys.", "What's left per campaign, with next send time in ET and a warning if a workflow is edited."]}
 ]

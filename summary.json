@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 14, 5:45am ET",
+ "as_of": "Dec 14, 5:45am ET; Trial Recapture + Card Failure 9:13am ET",
  "yesterday": "2026-12-13",
  "camps": {
   "op": {
@@ -53,6 +53,78 @@
    },
    "left": 0,
    "next": null
+  },
+  "tr": {
+   "yesterday": {
+    "sent": 25,
+    "delivered": 25,
+    "opened": 14,
+    "clicked": 0,
+    "unsub": 0,
+    "bounced": 0,
+    "complaints": 0,
+    "emails": 1,
+    "subject": "(ONE PIVOT) - What Do You Do With the Noise?",
+    "date": "2026-12-13"
+   },
+   "to_date": {
+    "sent": 85,
+    "delivered": 85,
+    "opened": 45,
+    "clicked": 3,
+    "unsub": 0,
+    "bounced": 0,
+    "complaints": 0,
+    "emails": 3
+   },
+   "left": 3,
+   "next": {
+    "date": "2026-12-15",
+    "subject": "(ONE PIVOT) - One Story Can Change Everything.",
+    "label": "Tue Dec 15, 6:00 AM ET"
+   },
+   "result": {
+    "label": "Reactivated",
+    "status": "ok",
+    "yesterday": 0,
+    "to_yday": 3
+   }
+  },
+  "cf": {
+   "yesterday": {
+    "sent": 12,
+    "delivered": 12,
+    "opened": 2,
+    "clicked": 0,
+    "unsub": 0,
+    "bounced": 0,
+    "complaints": 0,
+    "emails": 1,
+    "subject": "(ONE PIVOT) - Life Hasn't Stopped.",
+    "date": "2026-12-13"
+   },
+   "to_date": {
+    "sent": 38,
+    "delivered": 38,
+    "opened": 10,
+    "clicked": 0,
+    "unsub": 0,
+    "bounced": 0,
+    "complaints": 0,
+    "emails": 3
+   },
+   "left": 3,
+   "next": {
+    "date": "2026-12-15",
+    "subject": "(ONE PIVOT) - One Decision Can Change Your Day.",
+    "label": "Tue Dec 15, 6:00 AM ET"
+   },
+   "result": {
+    "label": "Card fixed",
+    "status": "pending",
+    "yesterday": null,
+    "to_yday": null
+   }
   }
  },
  "applications": {

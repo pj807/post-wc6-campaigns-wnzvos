@@ -1,10 +1,10 @@
-"""Post-WC6 campaigns dashboard: reads GHL (read-only GETs only) and writes data.json, summary.json and report.txt.
+"""Post-WC6 campaigns dashboard: reads GHL (read-only) and writes data.json, summary.json and report.txt.
 Totals only: no names, emails, phone numbers or contact IDs are ever written.
 
 Emails are matched by workflow step ID (GHL email stats per step), never by subject.
 If GHL errors, returns nothing, or an email's sends go down, the run stops and the last good numbers stay live.
 """
-import json, os, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import hashlib, json, os, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date as Date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -14,7 +14,7 @@ TZ = ZoneInfo(CFG["timezone"])            # "yesterday" = midnight to midnight P
 ET = ZoneInfo(CFG["display_timezone"])    # every time on the page is Eastern
 LOC = CFG["location_id"]
 BASE = "https://services.leadconnectorhq.com"
-REPORT_FORMAT = 2   # v2: report "To date" = emails sent through yesterday (not this morning's). Older frozen reports get rebuilt once.
+REPORT_FORMAT = 3   # v3: adds Trial Recapture + Card Failure. Numbers already frozen that morning are kept; only missing campaigns are added.
 KEEP = "Nothing published; the page keeps the last good numbers."
 FLAGS = []
 
@@ -89,6 +89,38 @@ class API:
             page += 1
         return [x for x in out if x[0] and x[0] >= since_utc]
 
+    def contacts_with_tag(self, tag):
+        """IDs of every contact with this tag (contact search: a lookup, it changes nothing). None if GHL refuses or returns short data."""
+        ids, after, total = [], None, None
+        for _ in range(50):
+            body = {"locationId": LOC, "pageLimit": 100, "filters": [{"field": "tags", "operator": "contains", "value": tag}]}
+            if after:
+                body["searchAfter"] = after
+            d = None
+            for i in range(4):
+                r = urllib.request.Request(BASE + "/contacts/search", data=json.dumps(body).encode(), method="POST", headers={
+                    "Authorization": "Bearer " + self.tok, "Version": "2021-07-28", "Accept": "application/json",
+                    "Content-Type": "application/json", "User-Agent": "post-wc6-kpi/1.0"})
+                try:
+                    with urllib.request.urlopen(r, timeout=120) as resp:
+                        d = json.loads(resp.read() or b"{}")
+                    break
+                except (urllib.error.HTTPError, urllib.error.URLError) as e:
+                    if getattr(e, "code", 500) not in (429,) and getattr(e, "code", 500) < 500:
+                        return None
+                    time.sleep(3 * (i + 1))
+            if d is None:
+                return None
+            rows = d.get("contacts", [])
+            total = d.get("total", total)
+            ids += [c["id"] for c in rows if tag in (c.get("tags") or [])]   # exact tag only
+            if len(rows) < 100:
+                break
+            after = rows[-1].get("searchAfter")
+            if not after:
+                return None
+        return set(ids) if ids and total is not None and len(ids) >= 0.9 * total else None
+
     def contact_tags(self, cid):
         try:
             return (self.get(f"/contacts/{cid}", soft=True).get("contact") or {}).get("tags") or []
@@ -106,15 +138,24 @@ def pt_midnight_utc(day):
     return datetime(d.year, d.month, d.day, tzinfo=TZ).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
-def send_at(day):   # the 6:00 AM ET send moment for a campaign day
+def send_at(day, hm=None):   # the send moment for a campaign day (6:00 AM ET unless the step has its own time)
     d = Date.fromisoformat(day)
-    h, m = map(int, CFG["send_time_et"].split(":"))
+    h, m = map(int, (hm or CFG["send_time_et"]).split(":"))
     return datetime(d.year, d.month, d.day, h, m, tzinfo=ET)
 
 
 def day_label(day, weekday=True):
     d = Date.fromisoformat(day)
     return (d.strftime("%a ") if weekday else "") + f"{d.strftime('%b')} {d.day}"
+
+
+def clock(hm=None):   # "12:00" -> "12:00 PM ET"
+    h, m = map(int, (hm or CFG["send_time_et"]).split(":"))
+    return f"{h % 12 or 12}:{m:02d} {'AM' if h < 12 else 'PM'} ET"
+
+
+def anon(cid):   # one-way hash of a contact ID, so no ID is ever written to the repo
+    return hashlib.sha256(cid.encode()).hexdigest()[:16]
 
 
 def et_stamp(t):   # "Dec 11, 7:04am ET"
@@ -192,12 +233,12 @@ def main():
             v = api.step_stats(c["workflow_id"], st["id"])
             if v is None:
                 raise SystemExit(f"Stopped: GHL wouldn't return stats for {st['name']}. {KEEP}")
-            sent = v["sent"] >= CFG["sent_min"]
-            due = send_at(st["date"]) if not st.get("on_enroll") else None
+            sent = v["sent"] >= c.get("sent_min", CFG["sent_min"])
+            due = send_at(st["date"], st.get("time")) if not st.get("on_enroll") else None
             if not sent and due and now > due + timedelta(hours=3):
-                plan_items.append(f"{st['name']} was due {day_label(st['date'])}, 6:00 AM ET, but GHL shows {v['sent']} sends.")
+                plan_items.append(f"{st['name']} was due {day_label(st['date'])}, {clock(st.get('time'))}, but GHL shows {v['sent']} sends.")
             e = {"camp": c["key"], "camp_short": c["short"], "step_id": st["id"], "date": st["date"], "step": st["name"],
-                 "subject": st["subject"], "status": "sent" if sent else "scheduled",
+                 "subject": st["subject"], "status": "sent" if sent else "scheduled", "time": clock(st.get("time")),
                  "sent": v["sent"], "delivered": v["delivered"], "opened": v["opened"], "clicked": v["clicked"],
                  "unsub": v["unsubscribed"], "bounced": v["permanentFail"], "complaints": v["complained"]}
             rows.append(e)
@@ -208,10 +249,10 @@ def main():
         nxt = next((r for r in rows if r["status"] != "sent"), None)
         camps[c["key"]] = {
             "key": c["key"], "name": c["name"], "short": c["short"], "audience": c["audience"], "color": c["color"],
-            "enrolled": c["enrolled"], "no_links": c["no_links"], "link": c.get("link"),
+            "enrolled": c["enrolled"], "new_until": c.get("new_until"), "no_links": c["no_links"], "link": c.get("link"),
             "workflow_status": (w or {}).get("status"), "planned": len(rows), "sent": len(sent_rows),
             "left": len(rows) - len(sent_rows), "last": rows[-1]["date"],
-            "next": {"date": nxt["date"], "subject": nxt["subject"], "label": f"{day_label(nxt['date'])}, 6:00 AM ET"} if nxt else None,
+            "next": {"date": nxt["date"], "subject": nxt["subject"], "label": f"{day_label(nxt['date'])}, {nxt['time']}"} if nxt else None,
         }
 
     stop = safety_check(prev, emails)
@@ -253,6 +294,12 @@ def main():
             apps = prev["applications"]
             FLAGS.append("Survey read refused this run; showing the last good application numbers.")
 
+    # ---- campaign results (Trial Recapture -> Reactivated, Card Failure -> Card fixed)
+    for c in CFG["campaigns"]:
+        if c.get("result"):
+            old = ((prev or {}).get("campaigns", {}).get(c["key"]) or {}).get("result") or {}
+            camps[c["key"]]["result"] = campaign_result(api, c, old, prev, today, yday)
+
     # ---- totals
     def tot(rows):
         t = {k: sum(r[k] for r in rows) for k in ("sent", "delivered", "opened", "clicked", "unsub", "bounced", "complaints")}
@@ -267,24 +314,37 @@ def main():
         c["yesterday"] = {**tot(y), "subject": y[0]["subject"] if y else None, "date": yday}
 
     # ---- frozen morning snapshot: the first run of each Pacific day (the 7am ET run) sets Garrett's report
-    report = build_report(camps, apps, yday, now)
+    def freeze(c):
+        res = c.get("result")
+        return {"yesterday": c["yesterday"], "to_date": c["to_yday"], "left": c["left"], "next": c["next"],
+                **({"result": {k: res.get(k) for k in ("label", "status", "yesterday", "to_yday")}} if res else {})}
+
+    APP_KEYS = ("status", "to_date", "yesterday", "from_campaign", "to_yday", "from_campaign_yday")
     frozen = (prev or {}).get("frozen") or {}
-    if frozen.get("yesterday") != yday or frozen.get("format") != REPORT_FORMAT:
-        if frozen.get("yesterday") == yday:
-            log(f"Report format changed (v{frozen.get('format', 1)} -> v{REPORT_FORMAT}): rebuilding today's report with current numbers.")
-        frozen = {"format": REPORT_FORMAT, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "as_of": et_stamp(now), "yesterday": yday, "report": report,
-                  "camps": {k: {"yesterday": c["yesterday"], "to_date": c["to_yday"], "left": c["left"], "next": c["next"]} for k, c in camps.items()},
-                  "applications": {k: apps.get(k) for k in ("status", "to_date", "yesterday", "from_campaign", "to_yday", "from_campaign_yday")}}
+    if frozen.get("yesterday") != yday:
+        frozen = {"format": REPORT_FORMAT, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "as_of": et_stamp(now), "yesterday": yday,
+                  "camps": {k: freeze(c) for k, c in camps.items()}, "applications": {k: apps.get(k) for k in APP_KEYS}}
         log("Morning snapshot set: today's report is fixed until tomorrow's 7am run.")
-    elif (frozen.get("applications") or {}).get("status") == "pending" and apps.get("status") == "ok":
-        frozen["report"] = build_report_from_frozen(frozen, apps, now)   # applications arrived later in the day: fill them in
-        frozen["applications"] = {k: apps.get(k) for k in ("status", "to_date", "yesterday", "from_campaign", "to_yday", "from_campaign_yday")}
+    else:
+        missing = [k for k in camps if k not in frozen["camps"]]
+        if missing:   # a campaign was added after this morning's report: add it, leave the other numbers as they were
+            frozen["camps"].update({k: freeze(camps[k]) for k in missing})
+            frozen["as_of"] += f"; {' + '.join(camps[k]['short'] for k in missing)} {et_stamp(now).split(', ')[1]}"
+            log("Added to today's report: " + ", ".join(missing))
+        for k, c in camps.items():   # a result source was confirmed later in the day: fill it in
+            if (c.get("result") or {}).get("status") == "ok" and (frozen["camps"][k].get("result") or {}).get("status") != "ok":
+                frozen["camps"][k]["result"] = freeze(c)["result"]
+        if (frozen.get("applications") or {}).get("status") == "pending" and apps.get("status") == "ok":
+            frozen["applications"] = {k: apps.get(k) for k in APP_KEYS}
+        frozen["format"] = REPORT_FORMAT
+    frozen["report"] = render_report(yday, frozen["as_of"], frozen["camps"], frozen["applications"])
 
     start = Date.fromisoformat(CFG["campaign_start"])
-    day_n = min(7, max(0, (today_et - start).days + 1))
+    days = (Date.fromisoformat(CFG["campaign_end"]) - start).days + 1
+    day_n = min(days, max(0, (today_et - start).days + 1))
     data = {
         "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "as_of": et_stamp(now),
-        "today": today.isoformat(), "yesterday": yday, "day": day_n, "days": 7,
+        "today": today.isoformat(), "yesterday": yday, "day": day_n, "days": days,
         "campaign_start": CFG["campaign_start"], "campaign_end": CFG["campaign_end"],
         "update_times_et": CFG["update_times_et"], "thresholds": CFG["thresholds"],
         "campaigns": camps, "emails": [{k: v for k, v in e.items() if k != "camp_short"} for e in emails],
@@ -301,20 +361,38 @@ def main():
     log("Wrote data.json, summary.json, report.txt")
 
 
-def build_report(camps, apps, yday, now):
-    op, sv = camps["op"], camps["sv"]
-    return render_report(yday, et_stamp(now), {k: {"yesterday": c["yesterday"], "to_date": c["to_yday"], "left": c["left"],
-                                                   "next": c["next"], "enrolled": c["enrolled"]} for k, c in camps.items()}, apps)
-
-
-def build_report_from_frozen(frozen, apps, now):
-    camps = {k: {**v, "enrolled": next(c["enrolled"] for c in CFG["campaigns"] if c["key"] == k)} for k, v in frozen["camps"].items()}
-    return render_report(frozen["yesterday"], frozen["as_of"], camps, apps)
+def campaign_result(api, c, old, prev, today, yday):
+    """Totals only. type "tag": people on the watch list who have the tag now, each counted once, on the day it was first seen."""
+    R = c["result"]
+    if R["type"] != "tag":
+        log(f"{c['short']}: {R['label'].lower()} pending (source not confirmed yet).")
+        return {"label": R["label"], "status": "pending"}
+    ids = api.contacts_with_tag(R["tag"])
+    if ids is None:
+        FLAGS.append(f"GHL didn't return the {R['tag']} tag list this run; showing the last good {R['label'].lower()} number.")
+        if old.get("status") == "ok":   # last good people, day counts redone for today
+            seen = dict(old["seen"])
+        else:
+            return {"label": R["label"], "status": "pending"}
+    else:
+        seen = {**R.get("seed", {}), **(old.get("seen") or {})}
+        # GHL gives no tag date. A tag first seen by the first run of a Pacific day came in since the last run the day before, so it counts for yesterday.
+        day = yday if prev and prev.get("today") == yday else today.isoformat()
+        watch = set(R["watch"])
+        for h in sorted({anon(i) for i in ids} & watch):
+            seen.setdefault(h, day)
+    by_day = {}
+    for d in seen.values():
+        by_day[d] = by_day.get(d, 0) + 1
+    out = {"label": R["label"], "status": "ok", "to_date": len(seen), "yesterday": by_day.get(yday, 0),
+           "to_yday": sum(n for d, n in by_day.items() if d <= yday), "by_day": dict(sorted(by_day.items())), "seen": seen}
+    log(f"{c['short']}: {R['label'].lower()} {out['to_date']} to date · {out['yesterday']} yesterday")
+    return out
 
 
 def render_report(yday, stamp, C, apps):
     def nxt(c):
-        return f"next: {day_label(c['next']['date'])}, 6:00 AM ET" if c["next"] else "all sent"
+        return f"next: {c['next']['label']}" if c["next"] else "all sent"
 
     def yline(c, clicks):
         y = c["yesterday"]
@@ -325,6 +403,15 @@ def render_report(yday, stamp, C, apps):
             parts.append(f"{pct(y['clicked'], y['delivered'], 2)}% clicked")
         parts.append(unsubs(y["unsub"]))
         return f"Yesterday: {y['subject']} — " + " · ".join(parts)
+
+    enrolled = {c["key"]: c["enrolled"] for c in CFG["campaigns"]}
+
+    def small(key, title):   # Trial Recapture + Card Failure
+        c, t, r = C[key], C[key]["to_date"], C[key]["result"]
+        res = fmt(r["to_yday"]) if r["status"] == "ok" else "pending"
+        return ["", f"{title} ({fmt(enrolled[key])} {next(x['audience'] for x in CFG['campaigns'] if x['key'] == key)})", yline(c, True),
+                f"To date: {em(t['emails'])} · {fmt(t['sent'])} sent · {pct(t['opened'], t['delivered'])}% opened · "
+                f"{pct(t['clicked'], t['delivered'], 2)}% clicked · {r['label']}: {res}"]
 
     op, sv = C["op"], C["sv"]
     t1, t2 = op["to_date"], sv["to_date"]
@@ -338,20 +425,24 @@ def render_report(yday, stamp, C, apps):
     lines = [
         f"After WarriorCon 6 — campaigns report for {d.strftime('%a')} {d.strftime('%b')} {d.day} (updated {stamp})",
         "",
-        "LEFT TO SEND (until Dec 13)",
+        f"LEFT TO SEND (until {day_label(CFG['campaign_end'], False)})",
         f"One Pivot: {em(op['left'])} — {nxt(op)}",
         f"Savage: {em(sv['left'])} — {nxt(sv)}",
+        f"Trial Recapture: {em(C['tr']['left'])} — {nxt(C['tr'])}",
+        f"Card Failure: {em(C['cf']['left'])} — {nxt(C['cf'])}",
         "",
-        f"WC6 + ONE PIVOT ({fmt(op['enrolled'])} graduates with the app)",
+        f"WC6 + ONE PIVOT ({fmt(enrolled['op'])} graduates with the app)",
         yline(op, False),
         f"To date: {em(t1['emails'])} · {fmt(t1['sent'])} sent · {pct(t1['opened'], t1['delivered'])}% opened · "
         f"{unsubs(t1['unsub'])} · {pct(t1['bounced'], t1['sent'])}% bounced",
         "",
-        f"SAVAGE SYNDICATE ({fmt(sv['enrolled'])} men)",
+        f"SAVAGE SYNDICATE ({fmt(enrolled['sv'])} men)",
         yline(sv, True),
         f"To date: {em(t2['emails'])} · {fmt(t2['sent'])} sent · {pct(t2['opened'], t2['delivered'])}% opened · "
         f"{pct(t2['clicked'], t2['delivered'], 2)}% clicked · {unsubs(t2['unsub'])}",
         aline,
+        *small("tr", "TRIAL RECAPTURE"),
+        *small("cf", "CARD FAILURE"),
         "",
         "(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
     ]

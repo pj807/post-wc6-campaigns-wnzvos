@@ -13,7 +13,7 @@
   :root{
     --bg:#000; --panel:#0b0b0b; --line:rgba(255,255,255,.12);
     --fg:#fafafa; --muted:#a3a6a5; --soft:#cfd4d2;
-    --red:#ee2b2b; --red-dark:#b81414; --gold:#d6a83a; --amber:#f5a524; --good:#37ca37;
+    --red:#ee2b2b; --red-dark:#b81414; --gold:#d6a83a; --blue:#4c8dff; --grey:#8f9593; --amber:#f5a524; --good:#37ca37;
     --head:"Agency FB","Saira Condensed",Impact,sans-serif;
     --body:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   }
@@ -63,7 +63,8 @@
   .camps{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
   @media (max-width:760px){.camps{grid-template-columns:1fr}}
   .ccard{background:var(--bg);padding:24px;border-top:3px solid var(--red)}
-  .ccard.gold{border-top-color:var(--gold)}
+  .ccard.gold{border-top-color:var(--gold)} .ccard.blue{border-top-color:var(--blue)} .ccard.grey{border-top-color:var(--grey)}
+  .new{display:inline-block;font:700 10px/1 var(--body);letter-spacing:.12em;background:var(--fg);color:#000;padding:4px 6px;border-radius:2px;margin-left:10px;vertical-align:5px}
   .ccard h3{font:700 28px/1 var(--head);text-transform:uppercase;margin-bottom:4px}
   .ccard .cs{font-size:12px;color:var(--muted);margin-bottom:18px}
   .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:18px}
@@ -92,7 +93,7 @@
   .msgs tr.sch td.s .sj{color:#6d706f}
   .msgs tr.tot td{background:var(--panel);font-weight:600}
   .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:0}
-  .dot.red{background:var(--red)} .dot.gold{background:var(--gold)}
+  .dot.red{background:var(--red)} .dot.gold{background:var(--gold)} .dot.blue{background:var(--blue)} .dot.grey{background:var(--grey)}
   .nolink{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
   .note{font-size:12px;color:var(--muted);line-height:1.55;margin-top:12px;max-width:820px}
 
@@ -100,7 +101,7 @@
   @media (max-width:760px){.apps{grid-template-columns:1fr}}
   .apps .stat{background:var(--bg);padding:22px 20px}
   .days{display:flex;gap:1px;background:var(--line);border:1px solid var(--line);border-top:0;flex-wrap:wrap}
-  .days div{flex:1 1 90px;background:var(--bg);padding:14px 16px;font-size:12px;color:var(--muted)}
+  .days div{flex:1 1 90px;background:var(--bg);padding:14px 10px;white-space:nowrap;font-size:12px;color:var(--muted)}
   .days div b{display:block;font:700 26px/1.1 var(--head);color:var(--fg);margin-top:4px}
   .days div.fut b{color:#4d504f}
   .pend{border:1px dashed var(--line);padding:22px;color:var(--soft);font-size:14px;line-height:1.5}
@@ -111,14 +112,14 @@
   .lgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
   @media (max-width:760px){.lgrid{grid-template-columns:1fr}}
   .lcard{background:var(--bg);padding:24px;border-top:3px solid var(--red)}
-  .lcard.gold{border-top-color:var(--gold)}
+  .lcard.gold{border-top-color:var(--gold)} .lcard.blue{border-top-color:var(--blue)} .lcard.grey{border-top-color:var(--grey)}
   .lcard .lk{font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:16px}
   .lbig{display:flex;align-items:baseline;gap:10px}
   .lbig b{font:700 56px/1 var(--head)}
   .lbig span{color:var(--muted);font-size:13px}
   .lbar{height:6px;background:#1c1c1c;margin:14px 0 10px}
   .lbar i{display:block;height:100%;background:var(--red)}
-  .lcard.gold .lbar i{background:var(--gold)}
+  .lcard.gold .lbar i{background:var(--gold)} .lcard.blue .lbar i{background:var(--blue)} .lcard.grey .lbar i{background:var(--grey)}
   .lmeta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
   .lnext{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--soft);line-height:1.55}
   .lnext b{color:var(--fg)}
@@ -132,13 +133,13 @@
 <div class="newver" id="newBar" hidden><span id="newTxt">New data in.</span><button id="newBtn" type="button">Show</button></div>
 <div class="wrap">
   <div class="bar">
-    <span class="ver" id="ver">v1.0</span>
+    <span class="ver" id="ver">v1.1</span>
     <div class="stamp">Last updated (ET)<strong id="asof">—</strong><span class="nxt" id="nxt"></span></div>
   </div>
 
   <div class="hero">
     <div class="eyebrow">After WarriorCon 6</div>
-    <h1>Campaigns <em>·</em> Dec 7–13</h1>
+    <h1>Campaigns <em>·</em> Dec 7–17</h1>
     <p id="heroLine">Loading…</p>
   </div>
 
@@ -154,8 +155,8 @@
   </section>
 
   <section>
-    <h2>The two <em>campaigns</em></h2>
-    <p class="sub">7 emails each, one a day at 6:00 AM ET, Dec 7–13. No texts. From Garrett J. White.</p>
+    <h2>The four <em>campaigns</em></h2>
+    <p class="sub">7 emails each, one a day. One Pivot and Savage: Dec 7–13. Trial Recapture and Card Failure: Dec 11–17. No texts. From Garrett J. White.</p>
     <div class="camps" id="camps"></div>
     <div class="seg" id="seg" role="group" aria-label="Date range">
       <button type="button" data-r="y">Yesterday</button><button type="button" data-r="7">Last 7 days</button><button type="button" data-r="all" class="on">Campaign to date</button>
@@ -194,7 +195,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const PAGE_VERSION = '1.0';
+const PAGE_VERSION = '1.1';
 const ET_TZ = 'America/New_York', PT_TZ = 'America/Los_Angeles';
 const $ = id => document.getElementById(id);
 const N = n => Number(n || 0).toLocaleString('en-US');
@@ -265,6 +266,7 @@ function totals(camp) {
   for (const k of ['sent', 'delivered', 'opened', 'clicked', 'unsub', 'bounced', 'complaints']) t[k] = rows.reduce((a, r) => a + r[k], 0);
   return t;
 }
+const KEYS = () => ['op', 'sv', 'tr', 'cf'].filter(k => D.campaigns[k]);
 const TH = () => D.thresholds;
 const unsubWarn = (u, d) => d && 100 * u / d > TH().email_unsub_pct;
 const bounceWarn = (b, s) => s && 100 * b / s > TH().email_bounce_pct;
@@ -278,34 +280,39 @@ function renderCamps() {
     h += stat('Opened', none ? '—' : P(t.opened, t.delivered) + '%', none ? 'no email in range' : `${N(t.opened)} of ${N(t.delivered)} delivered`, none ? 'dim' : '');
     if (c.no_links) h += stat('Clicked', 'No links', 'these emails have no links', 'dim');
     else h += stat('Clicked', none ? '—' : P(t.clicked, t.delivered, 2) + '%', none ? '' : `${N(t.clicked)} clicks`, none ? 'dim' : '');
-    h += stat('Unsubs', none ? '—' : N(t.unsub), none ? '' : P(t.unsub, t.delivered, 2) + '% of delivered', unsubWarn(t.unsub, t.delivered) ? 'warn' : (none ? 'dim' : ''));
+    if (!c.result) h += stat('Unsubs', none ? '—' : N(t.unsub), none ? '' : P(t.unsub, t.delivered, 2) + '% of delivered', unsubWarn(t.unsub, t.delivered) ? 'warn' : (none ? 'dim' : ''));
     if (c.key === 'sv') {
       if (A.status === 'ok') {
         const v = RANGE === 'y' ? A.yesterday : A.to_date;
         h += stat('Applications', N(v), RANGE === 'y' ? `yesterday · ${N(A.to_date)} to date` : `to date · ${N(A.from_campaign)} from campaign contacts`);
       } else h += stat('Applications', 'Pending', 'survey access being added', 'dim');
     }
-    return `<div class="ccard ${c.color === 'gold' ? 'gold' : ''}"><h3>${esc(c.name)}</h3>
+    if (c.result) {
+      const R = c.result;
+      if (R.status === 'ok') h += stat(R.label, N(RANGE === 'y' ? R.yesterday : R.to_date), RANGE === 'y' ? `yesterday · ${N(R.to_date)} to date` : `to date · of ${N(c.enrolled)} enrolled`);
+      else h += stat(R.label, 'Pending', 'source being confirmed', 'dim');
+    }
+    return `<div class="ccard ${c.color}"><h3>${esc(c.name)}${c.new_until && etDay(Date.now()) <= c.new_until ? '<span class="new">NEW</span>' : ''}</h3>
       <div class="cs">${N(c.to_date.emails)} of ${c.planned} emails sent · ${esc(c.audience)}</div><div class="stats">${h}</div></div>`;
   };
-  $('camps').innerHTML = card(D.campaigns.op) + card(D.campaigns.sv);
+  $('camps').innerHTML = KEYS().map(k => card(D.campaigns[k])).join('');
   $('rng').textContent = 'Showing: ' + rangeLabel() + ' (by the day each email was sent).';
 }
 
 function renderRows() {
   const cell = (v, d, dec = 1, warn = false) => `<td${warn ? ' class="warn"' : ''}><b>${N(v)}</b><span class="per">${P(v, d, dec)}%</span></td>`;
-  const order = [...D.emails].sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : (a.camp === 'op' ? -1 : 1));
+  const order = [...D.emails].sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : KEYS().indexOf(a.camp) - KEYS().indexOf(b.camp));
   const shown = order.filter(e => e.status !== 'sent' || inRange(e));
   let h = '';
   for (const e of shown) {
     const c = D.campaigns[e.camp], dot = `<span class="dot ${c.color}"></span>`;
     const name = `<td class="s">${dot}<b>${esc(c.short)}</b> · ${fmtD(e.date)}<span class="sj">${esc(e.subject)}</span></td>`;
-    if (e.status !== 'sent') { h += `<tr class="sch">${name}<td colspan="6">scheduled · ${fmtD(e.date, false)}, 6:00 AM ET</td></tr>`; continue; }
+    if (e.status !== 'sent') { h += `<tr class="sch">${name}<td colspan="6">scheduled · ${fmtD(e.date, false)}, ${esc(e.time)}</td></tr>`; continue; }
     h += `<tr>${name}<td><b>${N(e.sent)}</b></td>${cell(e.delivered, e.sent)}${cell(e.opened, e.delivered)}` +
       (c.no_links ? `<td><span class="nolink">No links</span></td>` : cell(e.clicked, e.delivered, 2)) +
       cell(e.unsub, e.delivered, 2, unsubWarn(e.unsub, e.delivered)) + cell(e.bounced, e.sent, 2, bounceWarn(e.bounced, e.sent)) + '</tr>';
   }
-  for (const k of ['op', 'sv']) {
+  for (const k of KEYS()) {
     const t = totals(k), c = D.campaigns[k]; if (!t.n) continue;
     h += `<tr class="tot"><td class="s"><span class="dot ${c.color}"></span>${esc(c.short)} total · ${t.n} email${t.n === 1 ? '' : 's'}</td><td><b>${N(t.sent)}</b></td>${cell(t.delivered, t.sent)}${cell(t.opened, t.delivered)}` +
       (c.no_links ? `<td><span class="nolink">No links</span></td>` : cell(t.clicked, t.delivered, 2)) +
@@ -335,19 +342,22 @@ function renderLeft() {
   $('planWarn').innerHTML = pc.stale ? `<div class="plan">! Plan may be out of date<ul>${pc.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>` : '';
   const card = c => {
     const pct = Math.round(100 * c.sent / c.planned), n = c.next;
-    return `<div class="lcard ${c.color === 'gold' ? 'gold' : ''}"><div class="lk">${esc(c.name)}</div>
+    return `<div class="lcard ${c.color}"><div class="lk">${esc(c.name)}</div>
       <div class="lbig"><b>${c.left}</b><span>email${c.left === 1 ? '' : 's'} left of ${c.planned}</span></div>
       <div class="lbar" role="img" aria-label="${c.sent} of ${c.planned} sent"><i style="width:${pct}%"></i></div>
       <div class="lmeta"><span>${c.sent} sent</span><span>last one ${fmtD(c.last)}</span></div>
       <div class="lnext">${n ? `Next: <b>${esc(n.label)}</b><br>Subject: “${esc(n.subject)}”` : 'All 7 emails have been sent.'}</div></div>`;
   };
-  $('left').innerHTML = card(D.campaigns.op) + card(D.campaigns.sv);
+  $('left').innerHTML = KEYS().map(k => card(D.campaigns[k])).join('');
 }
 
 function renderAll() {
   $('asof').textContent = D.as_of;
-  const op = D.campaigns.op, sv = D.campaigns.sv, left = Math.max(op.left, sv.left), n = op.next || sv.next;
-  $('heroLine').textContent = `Day ${Math.max(1, D.day)} of 7 · ` + (left ? `${left} email${left === 1 ? '' : 's'} left in each campaign · next send ${fmtD(n.date)}, 6:00 AM ET` : 'all emails sent');
+  const cs = KEYS().map(k => D.campaigns[k]), groups = {};
+  for (const c of cs) if (c.next) (groups[c.next.label] = groups[c.next.label] || []).push(c.short);
+  const next = Object.entries(groups).map(([t, n]) => `${n.join(' + ')}: ${t}`);
+  const done = cs.filter(c => !c.next).map(c => c.short);
+  $('heroLine').textContent = `${cs.length} campaigns · ` + (next.length ? 'next sends: ' + next.join(' · ') + (done.length ? ` · ${done.join(' + ')}: all sent` : '') : 'all emails sent');
   $('reportTxt').textContent = (D.frozen && D.frozen.report) || '';
   $('thU').textContent = D.thresholds.email_unsub_pct; $('thB').textContent = D.thresholds.email_bounce_pct;
   renderCamps(); renderRows(); renderApps(); renderLeft(); renderNext(); renderReportStatus();

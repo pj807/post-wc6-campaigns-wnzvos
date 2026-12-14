@@ -4,12 +4,25 @@
   "timezone": "America/Los_Angeles",
   "display_timezone": "America/New_York",
   "campaign_start": "2026-12-07",
-  "campaign_end": "2026-12-13",
+  "campaign_end": "2026-12-17",
   "send_time_et": "06:00",
-  "update_times_et": ["01:00", "07:00", "13:00", "19:00"],
-  "thresholds": {"_how": "A number turns red when it goes past these (percent). Unsub = of delivered, bounce = of sent.", "email_unsub_pct": 0.5, "email_bounce_pct": 2},
+  "update_times_et": [
+    "01:00",
+    "07:00",
+    "13:00",
+    "19:00"
+  ],
+  "thresholds": {
+    "_how": "A number turns red when it goes past these (percent). Unsub = of delivered, bounce = of sent.",
+    "email_unsub_pct": 0.5,
+    "email_bounce_pct": 2
+  },
   "sent_min": 10,
-  "safety": {"_how": "Stop (publish nothing) if an email's sends drop by more than this vs the last good run.", "sent_drop_ok_count": 5, "sent_drop_ok_pct": 0.5},
+  "safety": {
+    "_how": "Stop (publish nothing) if an email's sends drop by more than this vs the last good run.",
+    "sent_drop_ok_count": 5,
+    "sent_drop_ok_pct": 0.5
+  },
   "campaigns": [
     {
       "key": "op",
@@ -22,7 +35,10 @@
       "enrolled": 315,
       "_enrolled": "Live workflow list Dec 10, 2026 (total = active = 315). No trigger, so it only changes if someone is added by hand.",
       "no_links": true,
-      "baseline": {"version": 4, "updated_at": "2026-12-08T15:02:07.819Z"},
+      "baseline": {
+        "version": 4,
+        "updated_at": "2026-12-08T15:02:07.819Z"
+      },
       "steps": [
         {"id": "50ce5fc7-8837-467b-add7-7ed13ee12b9a", "date": "2026-12-07", "name": "Email - Dec 7 One Pivot", "subject": "The event is over. The game has begun.", "on_enroll": true},
         {"id": "1c9ea08a-eb99-4167-916e-c96be9753437", "date": "2026-12-08", "name": "Email - Dec 8 One Pivot", "subject": "The event is over. The game has begun."},
@@ -46,7 +62,10 @@
       "no_links": false,
       "link": "savagemodernman.com/vid1",
       "campaign_tag": "savage-dec-2027-emails",
-      "baseline": {"version": 4, "updated_at": "2026-12-08T15:02:10.210Z"},
+      "baseline": {
+        "version": 4,
+        "updated_at": "2026-12-08T15:02:10.210Z"
+      },
       "steps": [
         {"id": "56b49fc2-8bdc-4340-be34-a31bcc27f044", "date": "2026-12-07", "name": "Email - Dec 7 Savage", "subject": "45 men have made their decision.", "on_enroll": true},
         {"id": "595bb159-fed5-4a22-bfb0-3cd1807ab644", "date": "2026-12-08", "name": "Email - Dec 8 Savage", "subject": "Who has access to your mind?"},
@@ -55,6 +74,80 @@
         {"id": "1f8e1cb8-01fe-4dbf-9d7d-a9bd03610084", "date": "2026-12-11", "name": "Email - Dec 11 Savage", "subject": "We are not getting together to talk about winning."},
         {"id": "d9470a7b-c22d-4a94-9531-5e1c2cbc7a09", "date": "2026-12-12", "name": "Email - Dec 12 Savage", "subject": "You've proven you can build. Now what?"},
         {"id": "882a1a05-947b-4bde-b25b-d58d3c7a1bf0", "date": "2026-12-13", "name": "Email - Dec 13 Savage", "subject": "Who will you stand beside in 2027?"}
+      ]
+    },
+    {
+      "key": "tr",
+      "name": "Trial Recapture",
+      "short": "Trial Recapture",
+      "audience": "men whose trial ended",
+      "color": "blue",
+      "new_until": "2026-12-16",
+      "workflow_id": "e5a86672-fa4b-4000-ae8e-85b30cda9bd4",
+      "workflow_name": "1.1 - One Pivot Trial Recapture Emails (Dec 11-17)",
+      "enrolled": 36,
+      "_enrolled": "Live workflow list Dec 14, 2026: 36 total, 28 active. 5 who already had sub_power were removed after the Dec 11 email; 3 more left when sub_power came back.",
+      "no_links": false,
+      "link": "checkout.onepivot.com",
+      "sent_min": 1,
+      "baseline": {
+        "version": 5,
+        "updated_at": "2026-12-11T18:04:27.745Z"
+      },
+      "result": {
+        "label": "Reactivated",
+        "type": "tag",
+        "tag": "sub_power",
+        "since": "2026-12-11",
+        "_how": "PJ confirmed Dec 12: reactivated = sub_power tag added back after entering the campaign. 'watch' = one-way hashes of the 31 contacts who did NOT have the tag when the campaign started. GHL's API has no tag dates, so 'seed' holds the 3 found before v1.1 (dates from GHL: workflow 1.3 enrollment history, and the Dec 11 check in the build log); later ones are dated by the run that first sees the tag.",
+        "watch": ["029214000e253f20", "08bf18c353e2efcb", "0baecec7af483f6c", "0d4cd7d3a73f844a", "0d93f0137aa39137", "0f3998837c8fc8f4", "13612971cdcbaa83", "204bb07d6bd6633e", "28b35569a95747a9", "2b0c5fe3cfc51f85", "3024678790e42ec5", "39495245d9d24c11", "4334faa24c65ae79", "440fe78dd7733cb7", "4a6489052834ecb7", "538108ecf4780195", "55ae18a1cec8ec26", "6e7dac0dd2f82e98", "7b1f09295251f340", "82b9d194af1cf9be", "85cafdd22134f790", "86f8e1fe0288411c", "8c9528af829a3535", "9be1ab9d2ab9aa68", "a2c97224e7dd7e0b", "ac1a1eb92351ee9f", "afef8c17cc5fea77", "bf0f7930e88c3dfe", "da0bbd68ee486447", "dba08a0e371f2ce7", "fad2018c0cfa5d66"],
+        "seed": {
+          "4a6489052834ecb7": "2026-12-11",
+          "afef8c17cc5fea77": "2026-12-12",
+          "bf0f7930e88c3dfe": "2026-12-12"
+        }
+      },
+      "steps": [
+        {"id": "1f02c54f-de36-4aa5-8718-e3b7acd80208", "date": "2026-12-11", "time": "06:00", "name": "Email - Dec 11 Trial Recapture", "subject": "(ONE PIVOT) - There's Something You May Not Know.", "on_enroll": true},
+        {"id": "af339c52-ca36-4bc6-ad9c-3e8e9dd29a96", "date": "2026-12-12", "time": "12:00", "name": "Email - Dec 12 Trial Recapture", "subject": "(ONE PIVOT) - You Built the Game. Now what?"},
+        {"id": "d4281b42-536a-4356-beed-bf8e46d71ca1", "date": "2026-12-13", "time": "12:00", "name": "Email - Dec 13 Trial Recapture", "subject": "(ONE PIVOT) - What Do You Do With the Noise?"},
+        {"id": "839d87bb-8daa-428c-82a8-6a6d2a6dd162", "date": "2026-12-14", "time": "06:00", "name": "Email - Dec 14 Trial Recapture", "subject": "(ONE PIVOT) - Today, I Go Live."},
+        {"id": "b545fb84-bb4e-4c59-b31d-eab89386c31b", "date": "2026-12-15", "time": "06:00", "name": "Email - Dec 15 Trial Recapture", "subject": "(ONE PIVOT) - One Story Can Change Everything."},
+        {"id": "85fe7112-2331-44d3-a2ae-4627dee12105", "date": "2026-12-16", "time": "06:00", "name": "Email - Dec 16 Trial Recapture", "subject": "(ONE PIVOT) - What Are You Actually Investing In?"},
+        {"id": "0040fee2-27ea-49d9-b976-836421222475", "date": "2026-12-17", "time": "06:00", "name": "Email - Dec 17 Trial Recapture", "subject": "(ONE PIVOT) - Your Game Is Still Waiting."}
+      ]
+    },
+    {
+      "key": "cf",
+      "name": "Card Failure",
+      "short": "Card Failure",
+      "audience": "men whose payment failed",
+      "color": "grey",
+      "new_until": "2026-12-16",
+      "workflow_id": "c8d48575-f259-4215-9d5d-f1bac0862834",
+      "workflow_name": "1.2 - WC6 Card Failure Emails (Dec 11-17)",
+      "enrolled": 14,
+      "_enrolled": "Live workflow list Dec 14, 2026: 14 total, 12 active.",
+      "no_links": false,
+      "link": "app.wakeupwarrior.com/portal/settings/billing",
+      "sent_min": 1,
+      "baseline": {
+        "version": 3,
+        "updated_at": "2026-12-11T18:41:43.493Z"
+      },
+      "result": {
+        "label": "Card fixed",
+        "type": "pending",
+        "_how": "Source waiting for PJ to confirm."
+      },
+      "steps": [
+        {"id": "6136a0ba-cadb-4b12-b7de-0aff66351e49", "date": "2026-12-11", "time": "06:00", "name": "Email - Dec 11 Card Failure", "subject": "(ONE PIVOT) - There's a Small Issue With Your Account.", "on_enroll": true},
+        {"id": "0ea6b511-6897-4fb7-82f3-72d60a1bd6f4", "date": "2026-12-12", "time": "12:00", "name": "Email - Dec 12 Card Failure", "subject": "(ONE PIVOT) - Don't Interrupt What You Started."},
+        {"id": "ebb37b09-6912-4ac2-add0-c11acdb0a3b0", "date": "2026-12-13", "time": "12:00", "name": "Email - Dec 13 Card Failure", "subject": "(ONE PIVOT) - Life Hasn't Stopped."},
+        {"id": "a3f4ca53-5821-4e5a-930c-dfd4803678f2", "date": "2026-12-14", "time": "06:00", "name": "Email - Dec 14 Card Failure", "subject": "(ONE PIVOT) - I Want You in the Room Today."},
+        {"id": "3f2484b9-24eb-4c24-ac59-4f85f80c9fc6", "date": "2026-12-15", "time": "06:00", "name": "Email - Dec 15 Card Failure", "subject": "(ONE PIVOT) - One Decision Can Change Your Day."},
+        {"id": "b409d4da-2b9e-457e-b343-8af46ee21637", "date": "2026-12-16", "time": "06:00", "name": "Email - Dec 16 Card Failure", "subject": "(ONE PIVOT) - More Than a Software Subscription."},
+        {"id": "53b20fef-c597-41fd-aadb-d9fb972563b8", "date": "2026-12-17", "time": "06:00", "name": "Email - Dec 17 Card Failure", "subject": "(ONE PIVOT) - Let's Get You Back in the Game."}
       ]
     }
   ],
