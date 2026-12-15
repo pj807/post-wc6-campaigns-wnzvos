@@ -1,24 +1,24 @@
 {
- "as_of": "Dec 14, 5:45am ET; Trial Recapture + Card Failure 9:13am ET",
- "yesterday": "2026-12-13",
+ "as_of": "Dec 15, 3:42am ET",
+ "yesterday": "2026-12-14",
  "camps": {
   "op": {
    "yesterday": {
-    "sent": 291,
-    "delivered": 290,
-    "opened": 107,
+    "sent": 0,
+    "delivered": 0,
+    "opened": 0,
     "clicked": 0,
     "unsub": 0,
-    "bounced": 1,
+    "bounced": 0,
     "complaints": 0,
-    "emails": 1,
-    "subject": "Your next Weekly War begins today.",
-    "date": "2026-12-13"
+    "emails": 0,
+    "subject": null,
+    "date": "2026-12-14"
    },
    "to_date": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 928,
+    "opened": 944,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -30,24 +30,24 @@
   },
   "sv": {
    "yesterday": {
-    "sent": 22163,
-    "delivered": 21994,
-    "opened": 5712,
-    "clicked": 53,
-    "unsub": 11,
-    "bounced": 163,
+    "sent": 0,
+    "delivered": 0,
+    "opened": 0,
+    "clicked": 0,
+    "unsub": 0,
+    "bounced": 0,
     "complaints": 0,
-    "emails": 1,
-    "subject": "Who will you stand beside in 2027?",
-    "date": "2026-12-13"
+    "emails": 0,
+    "subject": null,
+    "date": "2026-12-14"
    },
    "to_date": {
     "sent": 155452,
-    "delivered": 154243,
-    "opened": 43132,
-    "clicked": 518,
-    "unsub": 167,
-    "bounced": 1145,
+    "delivered": 154242,
+    "opened": 43901,
+    "clicked": 521,
+    "unsub": 195,
+    "bounced": 1146,
     "complaints": 3,
     "emails": 7
    },
@@ -64,18 +64,18 @@
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - What Do You Do With the Noise?",
-    "date": "2026-12-13"
+    "subject": "(ONE PIVOT) - Today, I Go Live.",
+    "date": "2026-12-14"
    },
    "to_date": {
-    "sent": 85,
-    "delivered": 85,
-    "opened": 45,
+    "sent": 110,
+    "delivered": 110,
+    "opened": 60,
     "clicked": 3,
-    "unsub": 0,
+    "unsub": 1,
     "bounced": 0,
     "complaints": 0,
-    "emails": 3
+    "emails": 4
    },
    "left": 3,
    "next": {
@@ -100,18 +100,18 @@
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - Life Hasn't Stopped.",
-    "date": "2026-12-13"
+    "subject": "(ONE PIVOT) - I Want You in the Room Today.",
+    "date": "2026-12-14"
    },
    "to_date": {
-    "sent": 38,
-    "delivered": 38,
-    "opened": 10,
+    "sent": 50,
+    "delivered": 50,
+    "opened": 12,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
-    "emails": 3
+    "emails": 4
    },
    "left": 3,
    "next": {

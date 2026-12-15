@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14T22:44:40Z",
- "as_of": "Dec 14, 5:44pm ET",
- "today": "2026-12-14",
- "yesterday": "2026-12-13",
- "day": 8,
+ "generated_at": "2026-12-15T08:42:44Z",
+ "as_of": "Dec 15, 3:42am ET",
+ "today": "2026-12-15",
+ "yesterday": "2026-12-14",
+ "day": 9,
  "days": 11,
  "campaign_start": "2026-12-07",
  "campaign_end": "2026-12-17",
@@ -38,7 +38,7 @@
    "to_date": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 940,
+    "opened": 944,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -48,7 +48,7 @@
    "to_yday": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 940,
+    "opened": 944,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -56,16 +56,16 @@
     "emails": 7
    },
    "yesterday": {
-    "sent": 291,
-    "delivered": 290,
-    "opened": 115,
+    "sent": 0,
+    "delivered": 0,
+    "opened": 0,
     "clicked": 0,
     "unsub": 0,
-    "bounced": 1,
+    "bounced": 0,
     "complaints": 0,
-    "emails": 1,
-    "subject": "Your next Weekly War begins today.",
-    "date": "2026-12-13"
+    "emails": 0,
+    "subject": null,
+    "date": "2026-12-14"
    }
   },
   "sv": {
@@ -87,9 +87,9 @@
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 43659,
+    "opened": 43901,
     "clicked": 521,
-    "unsub": 175,
+    "unsub": 195,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -97,24 +97,24 @@
    "to_yday": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 43659,
+    "opened": 43901,
     "clicked": 521,
-    "unsub": 175,
+    "unsub": 195,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
    },
    "yesterday": {
-    "sent": 22163,
-    "delivered": 21993,
-    "opened": 5985,
-    "clicked": 56,
-    "unsub": 14,
-    "bounced": 164,
+    "sent": 0,
+    "delivered": 0,
+    "opened": 0,
+    "clicked": 0,
+    "unsub": 0,
+    "bounced": 0,
     "complaints": 0,
-    "emails": 1,
-    "subject": "Who will you stand beside in 2027?",
-    "date": "2026-12-13"
+    "emails": 0,
+    "subject": null,
+    "date": "2026-12-14"
    }
   },
   "tr": {
@@ -164,26 +164,26 @@
     "emails": 4
    },
    "to_yday": {
-    "sent": 85,
-    "delivered": 85,
-    "opened": 46,
+    "sent": 110,
+    "delivered": 110,
+    "opened": 60,
     "clicked": 3,
     "unsub": 1,
     "bounced": 0,
     "complaints": 0,
-    "emails": 3
+    "emails": 4
    },
    "yesterday": {
     "sent": 25,
     "delivered": 25,
-    "opened": 15,
+    "opened": 14,
     "clicked": 0,
-    "unsub": 1,
+    "unsub": 0,
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - What Do You Do With the Noise?",
-    "date": "2026-12-13"
+    "subject": "(ONE PIVOT) - Today, I Go Live.",
+    "date": "2026-12-14"
    }
   },
   "cf": {
@@ -221,14 +221,14 @@
     "emails": 4
    },
    "to_yday": {
-    "sent": 38,
-    "delivered": 38,
-    "opened": 10,
+    "sent": 50,
+    "delivered": 50,
+    "opened": 12,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
-    "emails": 3
+    "emails": 4
    },
    "yesterday": {
     "sent": 12,
@@ -239,8 +239,8 @@
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - Life Hasn't Stopped.",
-    "date": "2026-12-13"
+    "subject": "(ONE PIVOT) - I Want You in the Room Today.",
+    "date": "2026-12-14"
    }
   }
  },
@@ -319,7 +319,7 @@
    "time": "6:00 AM ET",
    "sent": 292,
    "delivered": 291,
-   "opened": 123,
+   "opened": 124,
    "clicked": 0,
    "unsub": 1,
    "bounced": 1,
@@ -335,7 +335,7 @@
    "time": "6:00 AM ET",
    "sent": 291,
    "delivered": 290,
-   "opened": 123,
+   "opened": 125,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -351,7 +351,7 @@
    "time": "6:00 AM ET",
    "sent": 291,
    "delivered": 290,
-   "opened": 115,
+   "opened": 116,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -367,9 +367,9 @@
    "time": "6:00 AM ET",
    "sent": 22228,
    "delivered": 22031,
-   "opened": 6228,
+   "opened": 6238,
    "clicked": 149,
-   "unsub": 36,
+   "unsub": 40,
    "bounced": 165,
    "complaints": 1
   },
@@ -383,9 +383,9 @@
    "time": "6:00 AM ET",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6433,
+   "opened": 6449,
    "clicked": 71,
-   "unsub": 30,
+   "unsub": 34,
    "bounced": 167,
    "complaints": 1
   },
@@ -399,9 +399,9 @@
    "time": "6:00 AM ET",
    "sent": 22235,
    "delivered": 22072,
-   "opened": 6310,
+   "opened": 6325,
    "clicked": 67,
-   "unsub": 33,
+   "unsub": 36,
    "bounced": 160,
    "complaints": 1
   },
@@ -415,9 +415,9 @@
    "time": "6:00 AM ET",
    "sent": 22209,
    "delivered": 22039,
-   "opened": 6275,
+   "opened": 6300,
    "clicked": 55,
-   "unsub": 23,
+   "unsub": 26,
    "bounced": 161,
    "complaints": 0
   },
@@ -431,9 +431,9 @@
    "time": "6:00 AM ET",
    "sent": 22193,
    "delivered": 22029,
-   "opened": 6390,
+   "opened": 6419,
    "clicked": 66,
-   "unsub": 25,
+   "unsub": 27,
    "bounced": 164,
    "complaints": 0
   },
@@ -447,9 +447,9 @@
    "time": "6:00 AM ET",
    "sent": 22173,
    "delivered": 22005,
-   "opened": 6038,
+   "opened": 6083,
    "clicked": 57,
-   "unsub": 14,
+   "unsub": 16,
    "bounced": 165,
    "complaints": 0
   },
@@ -463,9 +463,9 @@
    "time": "6:00 AM ET",
    "sent": 22163,
    "delivered": 21993,
-   "opened": 5985,
+   "opened": 6087,
    "clicked": 56,
-   "unsub": 14,
+   "unsub": 16,
    "bounced": 164,
    "complaints": 0
   },
@@ -719,28 +719,27 @@
  "flags": [],
  "frozen": {
   "format": 3,
-  "at": "2026-12-14T10:45:05Z",
-  "as_of": "Dec 14, 5:45am ET; Trial Recapture + Card Failure 9:13am ET",
-  "yesterday": "2026-12-13",
-  "report": "After WarriorCon 6 \u2014 campaigns report for Sun Dec 13 (updated Dec 14, 5:45am ET; Trial Recapture + Card Failure 9:13am ET)\n\nLEFT TO SEND (until Dec 17)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\nTrial Recapture: 3 emails \u2014 next: Tue Dec 15, 6:00 AM ET\nCard Failure: 3 emails \u2014 next: Tue Dec 15, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: Your next Weekly War begins today. \u2014 291 sent \u00b7 36.9% opened \u00b7 0 unsubs\nTo date: 7 emails \u00b7 2,042 sent \u00b7 45.6% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: Who will you stand beside in 2027? \u2014 22,163 sent \u00b7 26.0% opened \u00b7 0.24% clicked \u00b7 11 unsubs\nTo date: 7 emails \u00b7 155,452 sent \u00b7 28.0% opened \u00b7 0.34% clicked \u00b7 167 unsubs\nApplications: 0 yesterday \u00b7 8 to date (2 from campaign contacts)\n\nTRIAL RECAPTURE (36 men whose trial ended)\nYesterday: (ONE PIVOT) - What Do You Do With the Noise? \u2014 25 sent \u00b7 56.0% opened \u00b7 0.00% clicked \u00b7 0 unsubs\nTo date: 3 emails \u00b7 85 sent \u00b7 52.9% opened \u00b7 3.53% clicked \u00b7 Reactivated: 3\n\nCARD FAILURE (14 men whose payment failed)\nYesterday: (ONE PIVOT) - Life Hasn't Stopped. \u2014 12 sent \u00b7 16.7% opened \u00b7 0.00% clicked \u00b7 0 unsubs\nTo date: 3 emails \u00b7 38 sent \u00b7 26.3% opened \u00b7 0.00% clicked \u00b7 Card fixed: pending\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)",
+  "at": "2026-12-15T08:42:44Z",
+  "as_of": "Dec 15, 3:42am ET",
+  "yesterday": "2026-12-14",
   "camps": {
    "op": {
     "yesterday": {
-     "sent": 291,
-     "delivered": 290,
-     "opened": 107,
+     "sent": 0,
+     "delivered": 0,
+     "opened": 0,
      "clicked": 0,
      "unsub": 0,
-     "bounced": 1,
+     "bounced": 0,
      "complaints": 0,
-     "emails": 1,
-     "subject": "Your next Weekly War begins today.",
-     "date": "2026-12-13"
+     "emails": 0,
+     "subject": null,
+     "date": "2026-12-14"
     },
     "to_date": {
      "sent": 2042,
      "delivered": 2036,
-     "opened": 928,
+     "opened": 944,
      "clicked": 0,
      "unsub": 2,
      "bounced": 6,
@@ -752,24 +751,24 @@
    },
    "sv": {
     "yesterday": {
-     "sent": 22163,
-     "delivered": 21994,
-     "opened": 5712,
-     "clicked": 53,
-     "unsub": 11,
-     "bounced": 163,
+     "sent": 0,
+     "delivered": 0,
+     "opened": 0,
+     "clicked": 0,
+     "unsub": 0,
+     "bounced": 0,
      "complaints": 0,
-     "emails": 1,
-     "subject": "Who will you stand beside in 2027?",
-     "date": "2026-12-13"
+     "emails": 0,
+     "subject": null,
+     "date": "2026-12-14"
     },
     "to_date": {
      "sent": 155452,
-     "delivered": 154243,
-     "opened": 43132,
-     "clicked": 518,
-     "unsub": 167,
-     "bounced": 1145,
+     "delivered": 154242,
+     "opened": 43901,
+     "clicked": 521,
+     "unsub": 195,
+     "bounced": 1146,
      "complaints": 3,
      "emails": 7
     },
@@ -786,18 +785,18 @@
      "bounced": 0,
      "complaints": 0,
      "emails": 1,
-     "subject": "(ONE PIVOT) - What Do You Do With the Noise?",
-     "date": "2026-12-13"
+     "subject": "(ONE PIVOT) - Today, I Go Live.",
+     "date": "2026-12-14"
     },
     "to_date": {
-     "sent": 85,
-     "delivered": 85,
-     "opened": 45,
+     "sent": 110,
+     "delivered": 110,
+     "opened": 60,
      "clicked": 3,
-     "unsub": 0,
+     "unsub": 1,
      "bounced": 0,
      "complaints": 0,
-     "emails": 3
+     "emails": 4
     },
     "left": 3,
     "next": {
@@ -822,18 +821,18 @@
      "bounced": 0,
      "complaints": 0,
      "emails": 1,
-     "subject": "(ONE PIVOT) - Life Hasn't Stopped.",
-     "date": "2026-12-13"
+     "subject": "(ONE PIVOT) - I Want You in the Room Today.",
+     "date": "2026-12-14"
     },
     "to_date": {
-     "sent": 38,
-     "delivered": 38,
-     "opened": 10,
+     "sent": 50,
+     "delivered": 50,
+     "opened": 12,
      "clicked": 0,
      "unsub": 0,
      "bounced": 0,
      "complaints": 0,
-     "emails": 3
+     "emails": 4
     },
     "left": 3,
     "next": {
@@ -856,6 +855,7 @@
    "from_campaign": 2,
    "to_yday": 8,
    "from_campaign_yday": 2
-  }
+  },
+  "report": "After WarriorCon 6 \u2014 campaigns report for Mon Dec 14 (updated Dec 15, 3:42am ET)\n\nLEFT TO SEND (until Dec 17)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\nTrial Recapture: 3 emails \u2014 next: Tue Dec 15, 6:00 AM ET\nCard Failure: 3 emails \u2014 next: Tue Dec 15, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: no email sent\nTo date: 7 emails \u00b7 2,042 sent \u00b7 46.4% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: no email sent\nTo date: 7 emails \u00b7 155,452 sent \u00b7 28.5% opened \u00b7 0.34% clicked \u00b7 195 unsubs\nApplications: 0 yesterday \u00b7 8 to date (2 from campaign contacts)\n\nTRIAL RECAPTURE (36 men whose trial ended)\nYesterday: (ONE PIVOT) - Today, I Go Live. \u2014 25 sent \u00b7 56.0% opened \u00b7 0.00% clicked \u00b7 0 unsubs\nTo date: 4 emails \u00b7 110 sent \u00b7 54.5% opened \u00b7 2.73% clicked \u00b7 Reactivated: 3\n\nCARD FAILURE (14 men whose payment failed)\nYesterday: (ONE PIVOT) - I Want You in the Room Today. \u2014 12 sent \u00b7 16.7% opened \u00b7 0.00% clicked \u00b7 0 unsubs\nTo date: 4 emails \u00b7 50 sent \u00b7 24.0% opened \u00b7 0.00% clicked \u00b7 Card fixed: pending\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)"
  }
 }
