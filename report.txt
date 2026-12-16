@@ -1,26 +1,26 @@
-After WarriorCon 6 — campaigns report for Mon Dec 14 (updated Dec 15, 3:42am ET)
+After WarriorCon 6 — campaigns report for Tue Dec 15 (updated Dec 16, 3:04am ET)
 
 LEFT TO SEND (until Dec 17)
 One Pivot: 0 emails — all sent
 Savage: 0 emails — all sent
-Trial Recapture: 3 emails — next: Tue Dec 15, 6:00 AM ET
-Card Failure: 3 emails — next: Tue Dec 15, 6:00 AM ET
+Trial Recapture: 2 emails — next: Wed Dec 16, 6:00 AM ET
+Card Failure: 2 emails — next: Wed Dec 16, 6:00 AM ET
 
 WC6 + ONE PIVOT (315 graduates with the app)
 Yesterday: no email sent
-To date: 7 emails · 2,042 sent · 46.4% opened · 2 unsubs · 0.3% bounced
+To date: 7 emails · 2,042 sent · 47.1% opened · 2 unsubs · 0.3% bounced
 
 SAVAGE SYNDICATE (23,944 men)
 Yesterday: no email sent
-To date: 7 emails · 155,452 sent · 28.5% opened · 0.34% clicked · 195 unsubs
-Applications: 0 yesterday · 8 to date (2 from campaign contacts)
+To date: 7 emails · 155,452 sent · 28.7% opened · 0.34% clicked · 218 unsubs
+Applications: 1 yesterday · 9 to date (2 from campaign contacts)
 
 TRIAL RECAPTURE (36 men whose trial ended)
-Yesterday: (ONE PIVOT) - Today, I Go Live. — 25 sent · 56.0% opened · 0.00% clicked · 0 unsubs
-To date: 4 emails · 110 sent · 54.5% opened · 2.73% clicked · Reactivated: 3
+Yesterday: (ONE PIVOT) - One Story Can Change Everything. — 24 sent · 41.7% opened · 0.00% clicked · 1 unsub
+To date: 5 emails · 134 sent · 53.0% opened · 2.24% clicked · Reactivated: 3
 
 CARD FAILURE (14 men whose payment failed)
-Yesterday: (ONE PIVOT) - I Want You in the Room Today. — 12 sent · 16.7% opened · 0.00% clicked · 0 unsubs
-To date: 4 emails · 50 sent · 24.0% opened · 0.00% clicked · Card fixed: pending
+Yesterday: (ONE PIVOT) - One Decision Can Change Your Day. — 12 sent · 33.3% opened · 0.00% clicked · 0 unsubs
+To date: 5 emails · 62 sent · 29.0% opened · 1.61% clicked · Card fixed: pending
 
 (One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)

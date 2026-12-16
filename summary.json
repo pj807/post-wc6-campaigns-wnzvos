@@ -1,6 +1,6 @@
 {
- "as_of": "Dec 15, 3:42am ET",
- "yesterday": "2026-12-14",
+ "as_of": "Dec 16, 3:04am ET",
+ "yesterday": "2026-12-15",
  "camps": {
   "op": {
    "yesterday": {
@@ -13,12 +13,12 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-14"
+    "date": "2026-12-15"
    },
    "to_date": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 944,
+    "opened": 958,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -39,14 +39,14 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-14"
+    "date": "2026-12-15"
    },
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 43901,
+    "opened": 44310,
     "clicked": 521,
-    "unsub": 195,
+    "unsub": 218,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -56,32 +56,32 @@
   },
   "tr": {
    "yesterday": {
-    "sent": 25,
-    "delivered": 25,
-    "opened": 14,
+    "sent": 24,
+    "delivered": 24,
+    "opened": 10,
     "clicked": 0,
-    "unsub": 0,
-    "bounced": 0,
-    "complaints": 0,
-    "emails": 1,
-    "subject": "(ONE PIVOT) - Today, I Go Live.",
-    "date": "2026-12-14"
-   },
-   "to_date": {
-    "sent": 110,
-    "delivered": 110,
-    "opened": 60,
-    "clicked": 3,
     "unsub": 1,
     "bounced": 0,
     "complaints": 0,
-    "emails": 4
-   },
-   "left": 3,
-   "next": {
-    "date": "2026-12-15",
+    "emails": 1,
     "subject": "(ONE PIVOT) - One Story Can Change Everything.",
-    "label": "Tue Dec 15, 6:00 AM ET"
+    "date": "2026-12-15"
+   },
+   "to_date": {
+    "sent": 134,
+    "delivered": 134,
+    "opened": 71,
+    "clicked": 3,
+    "unsub": 2,
+    "bounced": 0,
+    "complaints": 0,
+    "emails": 5
+   },
+   "left": 2,
+   "next": {
+    "date": "2026-12-16",
+    "subject": "(ONE PIVOT) - What Are You Actually Investing In?",
+    "label": "Wed Dec 16, 6:00 AM ET"
    },
    "result": {
     "label": "Reactivated",
@@ -94,30 +94,30 @@
    "yesterday": {
     "sent": 12,
     "delivered": 12,
-    "opened": 2,
+    "opened": 4,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - I Want You in the Room Today.",
-    "date": "2026-12-14"
+    "subject": "(ONE PIVOT) - One Decision Can Change Your Day.",
+    "date": "2026-12-15"
    },
    "to_date": {
-    "sent": 50,
-    "delivered": 50,
-    "opened": 12,
-    "clicked": 0,
+    "sent": 62,
+    "delivered": 62,
+    "opened": 18,
+    "clicked": 1,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
-    "emails": 4
+    "emails": 5
    },
-   "left": 3,
+   "left": 2,
    "next": {
-    "date": "2026-12-15",
-    "subject": "(ONE PIVOT) - One Decision Can Change Your Day.",
-    "label": "Tue Dec 15, 6:00 AM ET"
+    "date": "2026-12-16",
+    "subject": "(ONE PIVOT) - More Than a Software Subscription.",
+    "label": "Wed Dec 16, 6:00 AM ET"
    },
    "result": {
     "label": "Card fixed",
@@ -129,10 +129,10 @@
  },
  "applications": {
   "status": "ok",
-  "to_date": 8,
-  "yesterday": 0,
+  "to_date": 9,
+  "yesterday": 1,
   "from_campaign": 2,
-  "to_yday": 8,
+  "to_yday": 9,
   "from_campaign_yday": 2
  }
 }
