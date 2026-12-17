@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T03:15:18Z",
- "as_of": "Dec 16, 10:15pm ET",
- "today": "2026-12-16",
- "yesterday": "2026-12-15",
- "day": 10,
+ "generated_at": "2026-12-17T11:43:14Z",
+ "as_of": "Dec 17, 6:43am ET",
+ "today": "2026-12-17",
+ "yesterday": "2026-12-16",
+ "day": 11,
  "days": 11,
  "campaign_start": "2026-12-07",
  "campaign_end": "2026-12-17",
@@ -38,7 +38,7 @@
    "to_date": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 962,
+    "opened": 963,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -48,7 +48,7 @@
    "to_yday": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 962,
+    "opened": 963,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -65,7 +65,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   },
   "sv": {
@@ -87,9 +87,9 @@
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 44496,
+    "opened": 44579,
     "clicked": 522,
-    "unsub": 222,
+    "unsub": 227,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -97,9 +97,9 @@
    "to_yday": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 44496,
+    "opened": 44579,
     "clicked": 522,
-    "unsub": 222,
+    "unsub": 227,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -114,7 +114,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   },
   "tr": {
@@ -129,14 +129,10 @@
    "link": "checkout.onepivot.com",
    "workflow_status": "published",
    "planned": 7,
-   "sent": 6,
-   "left": 1,
+   "sent": 7,
+   "left": 0,
    "last": "2026-12-17",
-   "next": {
-    "date": "2026-12-17",
-    "subject": "(ONE PIVOT) - Your Game Is Still Waiting.",
-    "label": "Thu Dec 17, 6:00 AM ET"
-   },
+   "next": null,
    "result": {
     "label": "Reactivated",
     "status": "ok",
@@ -154,36 +150,36 @@
     }
    },
    "to_date": {
+    "sent": 180,
+    "delivered": 180,
+    "opened": 87,
+    "clicked": 3,
+    "unsub": 2,
+    "bounced": 0,
+    "complaints": 0,
+    "emails": 7
+   },
+   "to_yday": {
     "sent": 157,
     "delivered": 157,
-    "opened": 79,
+    "opened": 80,
     "clicked": 3,
     "unsub": 2,
     "bounced": 0,
     "complaints": 0,
     "emails": 6
    },
-   "to_yday": {
-    "sent": 134,
-    "delivered": 134,
-    "opened": 71,
-    "clicked": 3,
-    "unsub": 2,
-    "bounced": 0,
-    "complaints": 0,
-    "emails": 5
-   },
    "yesterday": {
-    "sent": 24,
-    "delivered": 24,
-    "opened": 10,
+    "sent": 23,
+    "delivered": 23,
+    "opened": 9,
     "clicked": 0,
-    "unsub": 1,
+    "unsub": 0,
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - One Story Can Change Everything.",
-    "date": "2026-12-15"
+    "subject": "(ONE PIVOT) - What Are You Actually Investing In?",
+    "date": "2026-12-16"
    }
   },
   "cf": {
@@ -198,19 +194,25 @@
    "link": "app.wakeupwarrior.com/portal/settings/billing",
    "workflow_status": "published",
    "planned": 7,
-   "sent": 6,
-   "left": 1,
+   "sent": 7,
+   "left": 0,
    "last": "2026-12-17",
-   "next": {
-    "date": "2026-12-17",
-    "subject": "(ONE PIVOT) - Let's Get You Back in the Game.",
-    "label": "Thu Dec 17, 6:00 AM ET"
-   },
+   "next": null,
    "result": {
     "label": "Card fixed",
     "status": "pending"
    },
    "to_date": {
+    "sent": 86,
+    "delivered": 86,
+    "opened": 23,
+    "clicked": 1,
+    "unsub": 0,
+    "bounced": 0,
+    "complaints": 0,
+    "emails": 7
+   },
+   "to_yday": {
     "sent": 74,
     "delivered": 74,
     "opened": 21,
@@ -220,27 +222,17 @@
     "complaints": 0,
     "emails": 6
    },
-   "to_yday": {
-    "sent": 62,
-    "delivered": 62,
-    "opened": 18,
-    "clicked": 1,
-    "unsub": 0,
-    "bounced": 0,
-    "complaints": 0,
-    "emails": 5
-   },
    "yesterday": {
     "sent": 12,
     "delivered": 12,
-    "opened": 4,
+    "opened": 3,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - One Decision Can Change Your Day.",
-    "date": "2026-12-15"
+    "subject": "(ONE PIVOT) - More Than a Software Subscription.",
+    "date": "2026-12-16"
    }
   }
  },
@@ -351,7 +343,7 @@
    "time": "6:00 AM ET",
    "sent": 291,
    "delivered": 290,
-   "opened": 123,
+   "opened": 124,
    "clicked": 0,
    "unsub": 0,
    "bounced": 1,
@@ -367,9 +359,9 @@
    "time": "6:00 AM ET",
    "sent": 22228,
    "delivered": 22031,
-   "opened": 6282,
+   "opened": 6288,
    "clicked": 149,
-   "unsub": 43,
+   "unsub": 44,
    "bounced": 165,
    "complaints": 1
   },
@@ -383,9 +375,9 @@
    "time": "6:00 AM ET",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6495,
+   "opened": 6505,
    "clicked": 71,
-   "unsub": 37,
+   "unsub": 38,
    "bounced": 167,
    "complaints": 1
   },
@@ -399,9 +391,9 @@
    "time": "6:00 AM ET",
    "sent": 22235,
    "delivered": 22072,
-   "opened": 6370,
+   "opened": 6381,
    "clicked": 67,
-   "unsub": 39,
+   "unsub": 40,
    "bounced": 160,
    "complaints": 1
   },
@@ -415,9 +407,9 @@
    "time": "6:00 AM ET",
    "sent": 22209,
    "delivered": 22039,
-   "opened": 6355,
+   "opened": 6366,
    "clicked": 55,
-   "unsub": 29,
+   "unsub": 30,
    "bounced": 161,
    "complaints": 0
   },
@@ -431,7 +423,7 @@
    "time": "6:00 AM ET",
    "sent": 22193,
    "delivered": 22029,
-   "opened": 6509,
+   "opened": 6519,
    "clicked": 66,
    "unsub": 32,
    "bounced": 164,
@@ -447,7 +439,7 @@
    "time": "6:00 AM ET",
    "sent": 22173,
    "delivered": 22005,
-   "opened": 6197,
+   "opened": 6215,
    "clicked": 57,
    "unsub": 20,
    "bounced": 165,
@@ -463,9 +455,9 @@
    "time": "6:00 AM ET",
    "sent": 22163,
    "delivered": 21993,
-   "opened": 6288,
+   "opened": 6305,
    "clicked": 57,
-   "unsub": 22,
+   "unsub": 23,
    "bounced": 164,
    "complaints": 0
   },
@@ -559,7 +551,7 @@
    "time": "6:00 AM ET",
    "sent": 23,
    "delivered": 23,
-   "opened": 8,
+   "opened": 9,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
@@ -571,11 +563,11 @@
    "date": "2026-12-17",
    "step": "Email - Dec 17 Trial Recapture",
    "subject": "(ONE PIVOT) - Your Game Is Still Waiting.",
-   "status": "scheduled",
+   "status": "sent",
    "time": "6:00 AM ET",
-   "sent": 0,
-   "delivered": 0,
-   "opened": 0,
+   "sent": 23,
+   "delivered": 23,
+   "opened": 7,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
@@ -683,11 +675,11 @@
    "date": "2026-12-17",
    "step": "Email - Dec 17 Card Failure",
    "subject": "(ONE PIVOT) - Let's Get You Back in the Game.",
-   "status": "scheduled",
+   "status": "sent",
    "time": "6:00 AM ET",
-   "sent": 0,
-   "delivered": 0,
-   "opened": 0,
+   "sent": 12,
+   "delivered": 12,
+   "opened": 2,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
@@ -699,7 +691,7 @@
   "since": "2026-12-07",
   "status": "ok",
   "to_date": 9,
-  "yesterday": 1,
+  "yesterday": 0,
   "today": 0,
   "people": 9,
   "from_campaign": 2,
@@ -720,9 +712,9 @@
  "flags": [],
  "frozen": {
   "format": 3,
-  "at": "2026-12-16T08:04:02Z",
-  "as_of": "Dec 16, 3:04am ET",
-  "yesterday": "2026-12-15",
+  "at": "2026-12-17T11:43:14Z",
+  "as_of": "Dec 17, 6:43am ET",
+  "yesterday": "2026-12-16",
   "camps": {
    "op": {
     "yesterday": {
@@ -735,12 +727,12 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     },
     "to_date": {
      "sent": 2042,
      "delivered": 2036,
-     "opened": 958,
+     "opened": 963,
      "clicked": 0,
      "unsub": 2,
      "bounced": 6,
@@ -761,14 +753,14 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     },
     "to_date": {
      "sent": 155452,
      "delivered": 154242,
-     "opened": 44310,
-     "clicked": 521,
-     "unsub": 218,
+     "opened": 44579,
+     "clicked": 522,
+     "unsub": 227,
      "bounced": 1146,
      "complaints": 3,
      "emails": 7
@@ -778,33 +770,29 @@
    },
    "tr": {
     "yesterday": {
-     "sent": 24,
-     "delivered": 24,
-     "opened": 10,
+     "sent": 23,
+     "delivered": 23,
+     "opened": 9,
      "clicked": 0,
-     "unsub": 1,
+     "unsub": 0,
      "bounced": 0,
      "complaints": 0,
      "emails": 1,
-     "subject": "(ONE PIVOT) - One Story Can Change Everything.",
-     "date": "2026-12-15"
+     "subject": "(ONE PIVOT) - What Are You Actually Investing In?",
+     "date": "2026-12-16"
     },
     "to_date": {
-     "sent": 134,
-     "delivered": 134,
-     "opened": 71,
+     "sent": 157,
+     "delivered": 157,
+     "opened": 80,
      "clicked": 3,
      "unsub": 2,
      "bounced": 0,
      "complaints": 0,
-     "emails": 5
+     "emails": 6
     },
-    "left": 2,
-    "next": {
-     "date": "2026-12-16",
-     "subject": "(ONE PIVOT) - What Are You Actually Investing In?",
-     "label": "Wed Dec 16, 6:00 AM ET"
-    },
+    "left": 0,
+    "next": null,
     "result": {
      "label": "Reactivated",
      "status": "ok",
@@ -816,31 +804,27 @@
     "yesterday": {
      "sent": 12,
      "delivered": 12,
-     "opened": 4,
+     "opened": 3,
      "clicked": 0,
      "unsub": 0,
      "bounced": 0,
      "complaints": 0,
      "emails": 1,
-     "subject": "(ONE PIVOT) - One Decision Can Change Your Day.",
-     "date": "2026-12-15"
+     "subject": "(ONE PIVOT) - More Than a Software Subscription.",
+     "date": "2026-12-16"
     },
     "to_date": {
-     "sent": 62,
-     "delivered": 62,
-     "opened": 18,
+     "sent": 74,
+     "delivered": 74,
+     "opened": 21,
      "clicked": 1,
      "unsub": 0,
      "bounced": 0,
      "complaints": 0,
-     "emails": 5
+     "emails": 6
     },
-    "left": 2,
-    "next": {
-     "date": "2026-12-16",
-     "subject": "(ONE PIVOT) - More Than a Software Subscription.",
-     "label": "Wed Dec 16, 6:00 AM ET"
-    },
+    "left": 0,
+    "next": null,
     "result": {
      "label": "Card fixed",
      "status": "pending",
@@ -852,11 +836,11 @@
   "applications": {
    "status": "ok",
    "to_date": 9,
-   "yesterday": 1,
+   "yesterday": 0,
    "from_campaign": 2,
    "to_yday": 9,
    "from_campaign_yday": 2
   },
-  "report": "After WarriorCon 6 \u2014 campaigns report for Tue Dec 15 (updated Dec 16, 3:04am ET)\n\nLEFT TO SEND (until Dec 17)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\nTrial Recapture: 2 emails \u2014 next: Wed Dec 16, 6:00 AM ET\nCard Failure: 2 emails \u2014 next: Wed Dec 16, 6:00 AM ET\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: no email sent\nTo date: 7 emails \u00b7 2,042 sent \u00b7 47.1% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: no email sent\nTo date: 7 emails \u00b7 155,452 sent \u00b7 28.7% opened \u00b7 0.34% clicked \u00b7 218 unsubs\nApplications: 1 yesterday \u00b7 9 to date (2 from campaign contacts)\n\nTRIAL RECAPTURE (36 men whose trial ended)\nYesterday: (ONE PIVOT) - One Story Can Change Everything. \u2014 24 sent \u00b7 41.7% opened \u00b7 0.00% clicked \u00b7 1 unsub\nTo date: 5 emails \u00b7 134 sent \u00b7 53.0% opened \u00b7 2.24% clicked \u00b7 Reactivated: 3\n\nCARD FAILURE (14 men whose payment failed)\nYesterday: (ONE PIVOT) - One Decision Can Change Your Day. \u2014 12 sent \u00b7 33.3% opened \u00b7 0.00% clicked \u00b7 0 unsubs\nTo date: 5 emails \u00b7 62 sent \u00b7 29.0% opened \u00b7 1.61% clicked \u00b7 Card fixed: pending\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)"
+  "report": "After WarriorCon 6 \u2014 campaigns report for Wed Dec 16 (updated Dec 17, 6:43am ET)\n\nLEFT TO SEND (until Dec 17)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\nTrial Recapture: 0 emails \u2014 all sent\nCard Failure: 0 emails \u2014 all sent\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: no email sent\nTo date: 7 emails \u00b7 2,042 sent \u00b7 47.3% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: no email sent\nTo date: 7 emails \u00b7 155,452 sent \u00b7 28.9% opened \u00b7 0.34% clicked \u00b7 227 unsubs\nApplications: 0 yesterday \u00b7 9 to date (2 from campaign contacts)\n\nTRIAL RECAPTURE (36 men whose trial ended)\nYesterday: (ONE PIVOT) - What Are You Actually Investing In? \u2014 23 sent \u00b7 39.1% opened \u00b7 0.00% clicked \u00b7 0 unsubs\nTo date: 6 emails \u00b7 157 sent \u00b7 51.0% opened \u00b7 1.91% clicked \u00b7 Reactivated: 3\n\nCARD FAILURE (14 men whose payment failed)\nYesterday: (ONE PIVOT) - More Than a Software Subscription. \u2014 12 sent \u00b7 25.0% opened \u00b7 0.00% clicked \u00b7 0 unsubs\nTo date: 6 emails \u00b7 74 sent \u00b7 28.4% opened \u00b7 1.35% clicked \u00b7 Card fixed: pending\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)"
  }
 }

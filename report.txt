@@ -1,26 +1,26 @@
-After WarriorCon 6 — campaigns report for Tue Dec 15 (updated Dec 16, 3:04am ET)
+After WarriorCon 6 — campaigns report for Wed Dec 16 (updated Dec 17, 6:43am ET)
 
 LEFT TO SEND (until Dec 17)
 One Pivot: 0 emails — all sent
 Savage: 0 emails — all sent
-Trial Recapture: 2 emails — next: Wed Dec 16, 6:00 AM ET
-Card Failure: 2 emails — next: Wed Dec 16, 6:00 AM ET
+Trial Recapture: 0 emails — all sent
+Card Failure: 0 emails — all sent
 
 WC6 + ONE PIVOT (315 graduates with the app)
 Yesterday: no email sent
-To date: 7 emails · 2,042 sent · 47.1% opened · 2 unsubs · 0.3% bounced
+To date: 7 emails · 2,042 sent · 47.3% opened · 2 unsubs · 0.3% bounced
 
 SAVAGE SYNDICATE (23,944 men)
 Yesterday: no email sent
-To date: 7 emails · 155,452 sent · 28.7% opened · 0.34% clicked · 218 unsubs
-Applications: 1 yesterday · 9 to date (2 from campaign contacts)
+To date: 7 emails · 155,452 sent · 28.9% opened · 0.34% clicked · 227 unsubs
+Applications: 0 yesterday · 9 to date (2 from campaign contacts)
 
 TRIAL RECAPTURE (36 men whose trial ended)
-Yesterday: (ONE PIVOT) - One Story Can Change Everything. — 24 sent · 41.7% opened · 0.00% clicked · 1 unsub
-To date: 5 emails · 134 sent · 53.0% opened · 2.24% clicked · Reactivated: 3
+Yesterday: (ONE PIVOT) - What Are You Actually Investing In? — 23 sent · 39.1% opened · 0.00% clicked · 0 unsubs
+To date: 6 emails · 157 sent · 51.0% opened · 1.91% clicked · Reactivated: 3
 
 CARD FAILURE (14 men whose payment failed)
-Yesterday: (ONE PIVOT) - One Decision Can Change Your Day. — 12 sent · 33.3% opened · 0.00% clicked · 0 unsubs
-To date: 5 emails · 62 sent · 29.0% opened · 1.61% clicked · Card fixed: pending
+Yesterday: (ONE PIVOT) - More Than a Software Subscription. — 12 sent · 25.0% opened · 0.00% clicked · 0 unsubs
+To date: 6 emails · 74 sent · 28.4% opened · 1.35% clicked · Card fixed: pending
 
 (One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)

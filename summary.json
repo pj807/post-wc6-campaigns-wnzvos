@@ -1,6 +1,6 @@
 {
- "as_of": "Dec 16, 3:04am ET",
- "yesterday": "2026-12-15",
+ "as_of": "Dec 17, 6:43am ET",
+ "yesterday": "2026-12-16",
  "camps": {
   "op": {
    "yesterday": {
@@ -13,12 +13,12 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    },
    "to_date": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 958,
+    "opened": 963,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -39,14 +39,14 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    },
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 44310,
-    "clicked": 521,
-    "unsub": 218,
+    "opened": 44579,
+    "clicked": 522,
+    "unsub": 227,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -56,33 +56,29 @@
   },
   "tr": {
    "yesterday": {
-    "sent": 24,
-    "delivered": 24,
-    "opened": 10,
+    "sent": 23,
+    "delivered": 23,
+    "opened": 9,
     "clicked": 0,
-    "unsub": 1,
+    "unsub": 0,
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - One Story Can Change Everything.",
-    "date": "2026-12-15"
+    "subject": "(ONE PIVOT) - What Are You Actually Investing In?",
+    "date": "2026-12-16"
    },
    "to_date": {
-    "sent": 134,
-    "delivered": 134,
-    "opened": 71,
+    "sent": 157,
+    "delivered": 157,
+    "opened": 80,
     "clicked": 3,
     "unsub": 2,
     "bounced": 0,
     "complaints": 0,
-    "emails": 5
+    "emails": 6
    },
-   "left": 2,
-   "next": {
-    "date": "2026-12-16",
-    "subject": "(ONE PIVOT) - What Are You Actually Investing In?",
-    "label": "Wed Dec 16, 6:00 AM ET"
-   },
+   "left": 0,
+   "next": null,
    "result": {
     "label": "Reactivated",
     "status": "ok",
@@ -94,31 +90,27 @@
    "yesterday": {
     "sent": 12,
     "delivered": 12,
-    "opened": 4,
+    "opened": 3,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
     "emails": 1,
-    "subject": "(ONE PIVOT) - One Decision Can Change Your Day.",
-    "date": "2026-12-15"
+    "subject": "(ONE PIVOT) - More Than a Software Subscription.",
+    "date": "2026-12-16"
    },
    "to_date": {
-    "sent": 62,
-    "delivered": 62,
-    "opened": 18,
+    "sent": 74,
+    "delivered": 74,
+    "opened": 21,
     "clicked": 1,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
-    "emails": 5
+    "emails": 6
    },
-   "left": 2,
-   "next": {
-    "date": "2026-12-16",
-    "subject": "(ONE PIVOT) - More Than a Software Subscription.",
-    "label": "Wed Dec 16, 6:00 AM ET"
-   },
+   "left": 0,
+   "next": null,
    "result": {
     "label": "Card fixed",
     "status": "pending",
@@ -130,7 +122,7 @@
  "applications": {
   "status": "ok",
   "to_date": 9,
-  "yesterday": 1,
+  "yesterday": 0,
   "from_campaign": 2,
   "to_yday": 9,
   "from_campaign_yday": 2
