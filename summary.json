@@ -1,6 +1,6 @@
 {
- "as_of": "Dec 18, 6:22am ET",
- "yesterday": "2026-12-17",
+ "as_of": "Dec 19, 5:49am ET",
+ "yesterday": "2026-12-18",
  "camps": {
   "op": {
    "yesterday": {
@@ -13,12 +13,12 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-17"
+    "date": "2026-12-18"
    },
    "to_date": {
     "sent": 2042,
     "delivered": 2036,
-    "opened": 964,
+    "opened": 977,
     "clicked": 0,
     "unsub": 2,
     "bounced": 6,
@@ -39,14 +39,14 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-17"
+    "date": "2026-12-18"
    },
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 44721,
+    "opened": 44876,
     "clicked": 523,
-    "unsub": 243,
+    "unsub": 270,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -56,21 +56,21 @@
   },
   "tr": {
    "yesterday": {
-    "sent": 23,
-    "delivered": 23,
-    "opened": 10,
+    "sent": 0,
+    "delivered": 0,
+    "opened": 0,
     "clicked": 0,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
-    "emails": 1,
-    "subject": "(ONE PIVOT) - Your Game Is Still Waiting.",
-    "date": "2026-12-17"
+    "emails": 0,
+    "subject": null,
+    "date": "2026-12-18"
    },
    "to_date": {
     "sent": 180,
     "delivered": 180,
-    "opened": 92,
+    "opened": 94,
     "clicked": 3,
     "unsub": 2,
     "bounced": 0,
@@ -88,16 +88,16 @@
   },
   "cf": {
    "yesterday": {
-    "sent": 12,
-    "delivered": 12,
-    "opened": 3,
-    "clicked": 1,
+    "sent": 0,
+    "delivered": 0,
+    "opened": 0,
+    "clicked": 0,
     "unsub": 0,
     "bounced": 0,
     "complaints": 0,
-    "emails": 1,
-    "subject": "(ONE PIVOT) - Let's Get You Back in the Game.",
-    "date": "2026-12-17"
+    "emails": 0,
+    "subject": null,
+    "date": "2026-12-18"
    },
    "to_date": {
     "sent": 86,
