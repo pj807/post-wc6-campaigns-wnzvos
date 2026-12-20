@@ -1,4 +1,4 @@
-After WarriorCon 6 — campaigns report for Fri Dec 18 (updated Dec 19, 5:49am ET)
+After WarriorCon 6 — campaigns report for Sat Dec 19 (updated Dec 20, 5:52am ET)
 
 LEFT TO SEND (until Dec 17)
 One Pivot: 0 emails — all sent
@@ -8,11 +8,11 @@ Card Failure: 0 emails — all sent
 
 WC6 + ONE PIVOT (315 graduates with the app)
 Yesterday: no email sent
-To date: 7 emails · 2,042 sent · 48.0% opened · 2 unsubs · 0.3% bounced
+To date: 7 emails · 2,042 sent · 48.1% opened · 2 unsubs · 0.3% bounced
 
 SAVAGE SYNDICATE (23,944 men)
 Yesterday: no email sent
-To date: 7 emails · 155,452 sent · 29.1% opened · 0.34% clicked · 270 unsubs
+To date: 7 emails · 155,452 sent · 29.2% opened · 0.34% clicked · 271 unsubs
 Applications: 0 yesterday · 9 to date (2 from campaign contacts)
 
 TRIAL RECAPTURE (36 men whose trial ended)
@@ -21,6 +21,6 @@ To date: 7 emails · 180 sent · 52.2% opened · 1.67% clicked · Reactivated: 3
 
 CARD FAILURE (14 men whose payment failed)
 Yesterday: no email sent
-To date: 7 emails · 86 sent · 30.2% opened · 4.65% clicked · Card fixed: pending
+To date: 7 emails · 86 sent · 31.4% opened · 5.81% clicked · Card fixed: pending
 
 (One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)
