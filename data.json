@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T03:19:37Z",
- "as_of": "Dec 22, 10:19pm ET",
- "today": "2026-12-22",
- "yesterday": "2026-12-21",
+ "generated_at": "2026-12-23T12:22:07Z",
+ "as_of": "Dec 23, 7:22am ET",
+ "today": "2026-12-23",
+ "yesterday": "2026-12-22",
  "day": 11,
  "days": 11,
  "campaign_start": "2026-12-07",
@@ -65,7 +65,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    }
   },
   "sv": {
@@ -87,9 +87,9 @@
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 45294,
+    "opened": 45317,
     "clicked": 527,
-    "unsub": 312,
+    "unsub": 318,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -97,9 +97,9 @@
    "to_yday": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 45294,
+    "opened": 45317,
     "clicked": 527,
-    "unsub": 312,
+    "unsub": 318,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -114,7 +114,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    }
   },
   "tr": {
@@ -179,7 +179,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    }
   },
   "cf": {
@@ -232,7 +232,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    }
   }
  },
@@ -359,7 +359,7 @@
    "time": "6:00 AM ET",
    "sent": 22228,
    "delivered": 22031,
-   "opened": 6359,
+   "opened": 6362,
    "clicked": 150,
    "unsub": 54,
    "bounced": 165,
@@ -375,9 +375,9 @@
    "time": "6:00 AM ET",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6580,
+   "opened": 6584,
    "clicked": 72,
-   "unsub": 50,
+   "unsub": 51,
    "bounced": 167,
    "complaints": 1
   },
@@ -391,9 +391,9 @@
    "time": "6:00 AM ET",
    "sent": 22235,
    "delivered": 22072,
-   "opened": 6476,
+   "opened": 6477,
    "clicked": 67,
-   "unsub": 52,
+   "unsub": 53,
    "bounced": 160,
    "complaints": 1
   },
@@ -407,9 +407,9 @@
    "time": "6:00 AM ET",
    "sent": 22209,
    "delivered": 22039,
-   "opened": 6466,
+   "opened": 6470,
    "clicked": 55,
-   "unsub": 42,
+   "unsub": 43,
    "bounced": 161,
    "complaints": 0
   },
@@ -423,9 +423,9 @@
    "time": "6:00 AM ET",
    "sent": 22193,
    "delivered": 22029,
-   "opened": 6614,
+   "opened": 6615,
    "clicked": 66,
-   "unsub": 44,
+   "unsub": 45,
    "bounced": 164,
    "complaints": 0
   },
@@ -439,9 +439,9 @@
    "time": "6:00 AM ET",
    "sent": 22173,
    "delivered": 22005,
-   "opened": 6343,
+   "opened": 6346,
    "clicked": 58,
-   "unsub": 33,
+   "unsub": 34,
    "bounced": 165,
    "complaints": 0
   },
@@ -455,9 +455,9 @@
    "time": "6:00 AM ET",
    "sent": 22163,
    "delivered": 21993,
-   "opened": 6456,
+   "opened": 6463,
    "clicked": 59,
-   "unsub": 37,
+   "unsub": 38,
    "bounced": 164,
    "complaints": 0
   },
@@ -712,9 +712,9 @@
  "flags": [],
  "frozen": {
   "format": 3,
-  "at": "2026-12-22T12:44:11Z",
-  "as_of": "Dec 22, 7:44am ET",
-  "yesterday": "2026-12-21",
+  "at": "2026-12-23T12:22:07Z",
+  "as_of": "Dec 23, 7:22am ET",
+  "yesterday": "2026-12-22",
   "camps": {
    "op": {
     "yesterday": {
@@ -727,7 +727,7 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "to_date": {
      "sent": 2042,
@@ -753,14 +753,14 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "to_date": {
      "sent": 155452,
      "delivered": 154242,
-     "opened": 45225,
-     "clicked": 526,
-     "unsub": 306,
+     "opened": 45317,
+     "clicked": 527,
+     "unsub": 318,
      "bounced": 1146,
      "complaints": 3,
      "emails": 7
@@ -779,7 +779,7 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "to_date": {
      "sent": 180,
@@ -811,7 +811,7 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "to_date": {
      "sent": 86,
@@ -841,6 +841,6 @@
    "to_yday": 9,
    "from_campaign_yday": 2
   },
-  "report": "After WarriorCon 6 \u2014 campaigns report for Mon Dec 21 (updated Dec 22, 7:44am ET)\n\nLEFT TO SEND (until Dec 17)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\nTrial Recapture: 0 emails \u2014 all sent\nCard Failure: 0 emails \u2014 all sent\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: no email sent\nTo date: 7 emails \u00b7 2,042 sent \u00b7 48.3% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: no email sent\nTo date: 7 emails \u00b7 155,452 sent \u00b7 29.3% opened \u00b7 0.34% clicked \u00b7 306 unsubs\nApplications: 0 yesterday \u00b7 9 to date (2 from campaign contacts)\n\nTRIAL RECAPTURE (36 men whose trial ended)\nYesterday: no email sent\nTo date: 7 emails \u00b7 180 sent \u00b7 52.2% opened \u00b7 1.67% clicked \u00b7 Reactivated: 3\n\nCARD FAILURE (14 men whose payment failed)\nYesterday: no email sent\nTo date: 7 emails \u00b7 86 sent \u00b7 31.4% opened \u00b7 5.81% clicked \u00b7 Card fixed: pending\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)"
+  "report": "After WarriorCon 6 \u2014 campaigns report for Tue Dec 22 (updated Dec 23, 7:22am ET)\n\nLEFT TO SEND (until Dec 17)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\nTrial Recapture: 0 emails \u2014 all sent\nCard Failure: 0 emails \u2014 all sent\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: no email sent\nTo date: 7 emails \u00b7 2,042 sent \u00b7 48.3% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: no email sent\nTo date: 7 emails \u00b7 155,452 sent \u00b7 29.4% opened \u00b7 0.34% clicked \u00b7 318 unsubs\nApplications: 0 yesterday \u00b7 9 to date (2 from campaign contacts)\n\nTRIAL RECAPTURE (36 men whose trial ended)\nYesterday: no email sent\nTo date: 7 emails \u00b7 180 sent \u00b7 52.2% opened \u00b7 1.67% clicked \u00b7 Reactivated: 3\n\nCARD FAILURE (14 men whose payment failed)\nYesterday: no email sent\nTo date: 7 emails \u00b7 86 sent \u00b7 31.4% opened \u00b7 5.81% clicked \u00b7 Card fixed: pending\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)"
  }
 }
