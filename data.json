@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T21:55:56Z",
- "as_of": "Dec 23, 4:55pm ET",
+ "generated_at": "2026-12-24T03:15:03Z",
+ "as_of": "Dec 23, 10:15pm ET",
  "today": "2026-12-23",
  "yesterday": "2026-12-22",
  "day": 11,
@@ -87,9 +87,9 @@
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 45353,
+    "opened": 45360,
     "clicked": 527,
-    "unsub": 318,
+    "unsub": 324,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -97,9 +97,9 @@
    "to_yday": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 45353,
+    "opened": 45360,
     "clicked": 527,
-    "unsub": 318,
+    "unsub": 324,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -375,9 +375,9 @@
    "time": "6:00 AM ET",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6589,
+   "opened": 6590,
    "clicked": 72,
-   "unsub": 51,
+   "unsub": 52,
    "bounced": 167,
    "complaints": 1
   },
@@ -393,7 +393,7 @@
    "delivered": 22072,
    "opened": 6482,
    "clicked": 67,
-   "unsub": 53,
+   "unsub": 54,
    "bounced": 160,
    "complaints": 1
   },
@@ -407,9 +407,9 @@
    "time": "6:00 AM ET",
    "sent": 22209,
    "delivered": 22039,
-   "opened": 6472,
+   "opened": 6473,
    "clicked": 55,
-   "unsub": 43,
+   "unsub": 44,
    "bounced": 161,
    "complaints": 0
   },
@@ -425,7 +425,7 @@
    "delivered": 22029,
    "opened": 6622,
    "clicked": 66,
-   "unsub": 45,
+   "unsub": 46,
    "bounced": 164,
    "complaints": 0
   },
@@ -439,9 +439,9 @@
    "time": "6:00 AM ET",
    "sent": 22173,
    "delivered": 22005,
-   "opened": 6353,
+   "opened": 6355,
    "clicked": 58,
-   "unsub": 34,
+   "unsub": 35,
    "bounced": 165,
    "complaints": 0
   },
@@ -455,9 +455,9 @@
    "time": "6:00 AM ET",
    "sent": 22163,
    "delivered": 21993,
-   "opened": 6468,
+   "opened": 6471,
    "clicked": 59,
-   "unsub": 38,
+   "unsub": 39,
    "bounced": 164,
    "complaints": 0
   },
