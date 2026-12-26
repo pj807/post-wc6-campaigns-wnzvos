@@ -1,6 +1,6 @@
 {
- "as_of": "Dec 25, 7:17am ET",
- "yesterday": "2026-12-24",
+ "as_of": "Dec 26, 6:43am ET",
+ "yesterday": "2026-12-25",
  "camps": {
   "op": {
    "yesterday": {
@@ -13,7 +13,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    },
    "to_date": {
     "sent": 2042,
@@ -39,14 +39,14 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    },
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 45469,
+    "opened": 45513,
     "clicked": 528,
-    "unsub": 338,
+    "unsub": 344,
     "bounced": 1146,
     "complaints": 3,
     "emails": 7
@@ -65,7 +65,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    },
    "to_date": {
     "sent": 180,
@@ -97,7 +97,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    },
    "to_date": {
     "sent": 86,
@@ -121,10 +121,10 @@
  },
  "applications": {
   "status": "ok",
-  "to_date": 9,
-  "yesterday": 0,
+  "to_date": 10,
+  "yesterday": 1,
   "from_campaign": 2,
-  "to_yday": 9,
+  "to_yday": 10,
   "from_campaign_yday": 2
  }
 }
