@@ -1,6 +1,6 @@
 {
- "as_of": "Dec 28, 9:23am ET",
- "yesterday": "2026-12-27",
+ "as_of": "Dec 29, 8:35am ET",
+ "yesterday": "2026-12-28",
  "camps": {
   "op": {
    "yesterday": {
@@ -13,7 +13,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
    "to_date": {
     "sent": 2042,
@@ -39,12 +39,12 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 45621,
+    "opened": 45694,
     "clicked": 528,
     "unsub": 350,
     "bounced": 1146,
@@ -65,7 +65,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
    "to_date": {
     "sent": 180,
@@ -97,7 +97,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
    "to_date": {
     "sent": 86,
