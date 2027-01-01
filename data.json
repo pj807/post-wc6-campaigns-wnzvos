@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T03:48:51Z",
- "as_of": "Dec 31, 10:48pm ET",
- "today": "2026-12-31",
- "yesterday": "2026-12-30",
+ "generated_at": "2027-01-01T13:42:12Z",
+ "as_of": "Jan 1, 8:42am ET",
+ "today": "2027-01-01",
+ "yesterday": "2026-12-31",
  "day": 11,
  "days": 11,
  "campaign_start": "2026-12-07",
@@ -65,7 +65,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   },
   "sv": {
@@ -87,7 +87,7 @@
    "to_date": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 45806,
+    "opened": 45820,
     "clicked": 529,
     "unsub": 354,
     "bounced": 1146,
@@ -97,7 +97,7 @@
    "to_yday": {
     "sent": 155452,
     "delivered": 154242,
-    "opened": 45806,
+    "opened": 45820,
     "clicked": 529,
     "unsub": 354,
     "bounced": 1146,
@@ -114,7 +114,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   },
   "tr": {
@@ -179,7 +179,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   },
   "cf": {
@@ -232,7 +232,7 @@
     "complaints": 0,
     "emails": 0,
     "subject": null,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   }
  },
@@ -375,7 +375,7 @@
    "time": "6:00 AM ET",
    "sent": 22251,
    "delivered": 22073,
-   "opened": 6637,
+   "opened": 6639,
    "clicked": 72,
    "unsub": 52,
    "bounced": 167,
@@ -391,7 +391,7 @@
    "time": "6:00 AM ET",
    "sent": 22235,
    "delivered": 22072,
-   "opened": 6546,
+   "opened": 6548,
    "clicked": 67,
    "unsub": 56,
    "bounced": 160,
@@ -407,7 +407,7 @@
    "time": "6:00 AM ET",
    "sent": 22209,
    "delivered": 22039,
-   "opened": 6538,
+   "opened": 6541,
    "clicked": 55,
    "unsub": 48,
    "bounced": 161,
@@ -423,7 +423,7 @@
    "time": "6:00 AM ET",
    "sent": 22193,
    "delivered": 22029,
-   "opened": 6694,
+   "opened": 6696,
    "clicked": 66,
    "unsub": 52,
    "bounced": 164,
@@ -439,7 +439,7 @@
    "time": "6:00 AM ET",
    "sent": 22173,
    "delivered": 22005,
-   "opened": 6434,
+   "opened": 6436,
    "clicked": 58,
    "unsub": 43,
    "bounced": 165,
@@ -455,7 +455,7 @@
    "time": "6:00 AM ET",
    "sent": 22163,
    "delivered": 21993,
-   "opened": 6551,
+   "opened": 6554,
    "clicked": 61,
    "unsub": 49,
    "bounced": 164,
@@ -713,9 +713,9 @@
  "flags": [],
  "frozen": {
   "format": 3,
-  "at": "2026-12-31T13:10:34Z",
-  "as_of": "Dec 31, 8:10am ET",
-  "yesterday": "2026-12-30",
+  "at": "2027-01-01T13:42:12Z",
+  "as_of": "Jan 1, 8:42am ET",
+  "yesterday": "2026-12-31",
   "camps": {
    "op": {
     "yesterday": {
@@ -728,7 +728,7 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-30"
+     "date": "2026-12-31"
     },
     "to_date": {
      "sent": 2042,
@@ -754,12 +754,12 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-30"
+     "date": "2026-12-31"
     },
     "to_date": {
      "sent": 155452,
      "delivered": 154242,
-     "opened": 45782,
+     "opened": 45820,
      "clicked": 529,
      "unsub": 354,
      "bounced": 1146,
@@ -780,7 +780,7 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-30"
+     "date": "2026-12-31"
     },
     "to_date": {
      "sent": 180,
@@ -812,7 +812,7 @@
      "complaints": 0,
      "emails": 0,
      "subject": null,
-     "date": "2026-12-30"
+     "date": "2026-12-31"
     },
     "to_date": {
      "sent": 86,
@@ -842,6 +842,6 @@
    "to_yday": 10,
    "from_campaign_yday": 2
   },
-  "report": "After WarriorCon 6 \u2014 campaigns report for Wed Dec 30 (updated Dec 31, 8:10am ET)\n\nLEFT TO SEND (until Dec 17)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\nTrial Recapture: 0 emails \u2014 all sent\nCard Failure: 0 emails \u2014 all sent\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: no email sent\nTo date: 7 emails \u00b7 2,042 sent \u00b7 48.5% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: no email sent\nTo date: 7 emails \u00b7 155,452 sent \u00b7 29.7% opened \u00b7 0.34% clicked \u00b7 354 unsubs\nApplications: 0 yesterday \u00b7 10 to date (2 from campaign contacts)\n\nTRIAL RECAPTURE (36 men whose trial ended)\nYesterday: no email sent\nTo date: 7 emails \u00b7 180 sent \u00b7 52.8% opened \u00b7 1.67% clicked \u00b7 Reactivated: 3\n\nCARD FAILURE (14 men whose payment failed)\nYesterday: no email sent\nTo date: 7 emails \u00b7 86 sent \u00b7 31.4% opened \u00b7 5.81% clicked \u00b7 Card fixed: pending\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)"
+  "report": "After WarriorCon 6 \u2014 campaigns report for Thu Dec 31 (updated Jan 1, 8:42am ET)\n\nLEFT TO SEND (until Dec 17)\nOne Pivot: 0 emails \u2014 all sent\nSavage: 0 emails \u2014 all sent\nTrial Recapture: 0 emails \u2014 all sent\nCard Failure: 0 emails \u2014 all sent\n\nWC6 + ONE PIVOT (315 graduates with the app)\nYesterday: no email sent\nTo date: 7 emails \u00b7 2,042 sent \u00b7 48.5% opened \u00b7 2 unsubs \u00b7 0.3% bounced\n\nSAVAGE SYNDICATE (23,944 men)\nYesterday: no email sent\nTo date: 7 emails \u00b7 155,452 sent \u00b7 29.7% opened \u00b7 0.34% clicked \u00b7 354 unsubs\nApplications: 0 yesterday \u00b7 10 to date (2 from campaign contacts)\n\nTRIAL RECAPTURE (36 men whose trial ended)\nYesterday: no email sent\nTo date: 7 emails \u00b7 180 sent \u00b7 52.8% opened \u00b7 1.67% clicked \u00b7 Reactivated: 3\n\nCARD FAILURE (14 men whose payment failed)\nYesterday: no email sent\nTo date: 7 emails \u00b7 86 sent \u00b7 31.4% opened \u00b7 5.81% clicked \u00b7 Card fixed: pending\n\n(One Pivot emails have no links, so no click rate. Opens include Apple Mail auto-opens.)"
  }
 }
